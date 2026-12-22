@@ -6,7 +6,7 @@ Attach seats, cockpits, fuel tanks, VLS pods, radars, secondary turrets, and dec
 
 ![TurretAttachments showcase](docs/showcase.png)
 
-*Example build: an armored turret carrying an electro-optical pod, radome, search radar mast, smoke launchers, and a side-mounted missile launcher firing directly off the moving turret.*
+*Example build: an armored turret carrying an electro-optical pod, smoke launchers, and a side-mounted missile launcher firing directly off the moving turret.*
 
 ## Features
 
@@ -68,7 +68,6 @@ Attach seats, cockpits, fuel tanks, VLS pods, radars, secondary turrets, and dec
 
 - **Joints & hierarchy:** Preserves stock `PartJoint` connections and break force/torque thresholds. Only the stock joint leading to the mount is driven, while downstream parts follow through their existing joints. Massless decorative parts follow via root transform and their first physical child layer. `orgPos`/`orgRot` are updated across the subtree for saving, packing, and IVA.
 - **Physical mount protection:** Hooks `Part.PromoteToPhysicalPart` via `0Harmony` to skip branches with already-live turret mount joints in the temporary rebuild list, leaving the turret itself, sibling parts, and the part tree untouched. Avoid bridging moving mounts to the hull with manual struts or forced reinforcement.
-- **RBO-Servo & excluded parts:** Leaves RBO-Servo springs, solvers, support joints, and Harmony patches untouched. Stock robotics, servos, hinges, `ModuleCustomTurret` using them, struts, launch clamps, and `MissileLauncher` parts directly managed by `MissileTurret` are excluded as normal driven mounts. RBO-Servo can drive the base below a turret while TurretAttachments handles attachments above it.
 - **Log markers:**
   - `[TurretAttachments] Manual camera ray / cursor hooks: 3` confirms all three manual-aim hook sites registered.
   - `Physical mount protection enabled` confirms the promotion guard registered; `Preserved mounted joints during part promotion` logs the first preserved rebuild.
