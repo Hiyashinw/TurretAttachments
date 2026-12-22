@@ -1,0 +1,7789 @@
+{
+  "summary": {
+    "configs": 310,
+    "axes": 330,
+    "lockedSurface": 257,
+    "uniqueNames": 305,
+    "multiple": 19,
+    "missileMounts": 59,
+    "servoOverlap": 0,
+    "modelsRead": 260,
+    "modelReadErrors": 1,
+    "bothAxes": 329,
+    "oneAxis": 0,
+    "noAxis": 1,
+    "movingCollider": 299,
+    "noAttachableCollider": 1
+  },
+  "examples": [
+    {
+      "name": "bahaVLSQuad",
+      "node_attach": "0.0, 0.9, 0, 0, 1, 0, 0",
+      "attachRules": "1,1,1,1,1"
+    },
+    {
+      "name": "NMWB",
+      "node_stack_bottom": "0, 0, 0, 0, -1, 0, 1",
+      "node_attach": "0, 0, 0, 0, -1, 0, 1",
+      "attachRules": "1,1,0,0,1"
+    },
+    {
+      "name": "seatExternalCmd",
+      "node_attach": "0.0, 0.0, 0.2, 0.0, 0.0, -1.0",
+      "attachRules": "0,1,0,1,0"
+    },
+    {
+      "name": "Mark1Cockpit",
+      "node_stack_bottom": "0.0, -0.175, 0.0, 0.0, -1.0, 0.0, 1",
+      "attachRules": "1,0,1,1,0"
+    },
+    {
+      "name": "mk1pod_v2",
+      "node_stack_bottom": "0.0, -0.4050379, 0.0, 0.0, -1.0, 0.0, 1",
+      "attachRules": "1,0,1,1,0"
+    },
+    {
+      "name": "fuelTank",
+      "node_stack_bottom": "0.0, -0.9125, 0.0, 0.0, -1.0, 0.0",
+      "node_attach": "0.625, 0.0, 0.0, 1.0, 0.0, 0.0, 1",
+      "attachRules": "1,1,1,1,0"
+    },
+    {
+      "name": "structuralPanel1",
+      "node_stack_bottom": "0,-0.0275, 0, 0, -1, 0, 0",
+      "node_attach": "-0.5, 0, 0, -1, 0, 0, 0",
+      "attachRules": "1,1,1,1,1"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "BallTurret",
+      "source": "AviatorArsenal/Turrets/Ball Turret/ballturret.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "MG131zTurret",
+      "source": "AviatorArsenal/Turrets/MG131z Turret/mg131.cfg",
+      "axes": [
+        [
+          "Housing",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "bahaGatlingGun",
+      "source": "BDArmory/Parts/20mmVulcan/vulcanTurret.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "bahaABL",
+      "source": "BDArmory/Parts/ABL/ABL.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "bahaGoalKeeper",
+      "source": "BDArmory/Parts/goalkeeper/goalkeeper.cfg",
+      "axes": [
+        [
+          "gunYaw",
+          "gunPitch"
+        ],
+        [
+          "radarYaw",
+          "radarPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 9
+      },
+      "movingMeshes": 21
+    },
+    {
+      "name": "scanLockRadar1",
+      "source": "BDArmory/Parts/groundRadar/radar1.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "bahaH70Turret",
+      "source": "BDArmory/Parts/h70turret/h70turret.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 41
+    },
+    {
+      "name": "bahaM102Howitzer",
+      "source": "BDArmory/Parts/m102Howitzer/m102.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "base": 1
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "bahaM230ChainGun",
+      "source": "BDArmory/Parts/m230ChainGun/m230.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "base": 1
+      },
+      "movingMeshes": 20
+    },
+    {
+      "name": "missileTurretTest",
+      "source": "BDArmory/Parts/missileTurret/missileTurret.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ],
+        [
+          "radarYaw",
+          "radarPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 3,
+        "pitch": 1
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "bahaOMillennium",
+      "source": "BDArmory/Parts/oMillennium/oMillennium.cfg",
+      "axes": [
+        [
+          "aimYaw",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "patriotLauncherTurret",
+      "source": "BDArmory/Parts/patriotLauncher/patriotLauncher.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 5
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "bahaSidamTurret",
+      "source": "BDArmory/Parts/Sidam/part.cfg",
+      "axes": [
+        [
+          "Turret",
+          "GunMounts"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 2,
+        "pitch": 6
+      },
+      "movingMeshes": 14
+    },
+    {
+      "name": "towLauncherTurret",
+      "source": "BDArmory/Parts/towLauncher/towLauncher.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "baha100mmTurret",
+      "source": "BDArmoryExtended/Parts/100mmTurret/part.cfg",
+      "axes": [
+        [
+          "Turret",
+          "Rotator"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "baha130mmTurret",
+      "source": "BDArmoryExtended/Parts/130mmTurret/part.cfg",
+      "axes": [
+        [
+          "Turret",
+          "Rotor"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "baha76mmTurret",
+      "source": "BDArmoryExtended/Parts/76mmTurret/part.cfg",
+      "axes": [
+        [
+          "76Housing",
+          "BarrelShrouds"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "baha57mmTurret",
+      "source": "BDArmoryExtended/Parts/BoforsTurret/part.cfg",
+      "axes": [
+        [
+          "Housing",
+          "Rotator"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "baha105mmGun",
+      "source": "BDArmoryExtended/Parts/FixedGuns/105mmGun/howitzer.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 3
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "baha105mmRCL",
+      "source": "BDArmoryExtended/Parts/FixedGuns/105mmRCL/RCL.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "directoryModel": "RCL.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "baha120mmGunLong",
+      "source": "BDArmoryExtended/Parts/FixedGuns/120mmTankGuns/antiTank.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "baha120mmGun",
+      "source": "BDArmoryExtended/Parts/FixedGuns/120mmTankGuns/m1Abrams.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "baha155mmHowitzer",
+      "source": "BDArmoryExtended/Parts/FixedGuns/155mmHowitzer/howitzer.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "baha203mmHowitzer",
+      "source": "BDArmoryExtended/Parts/FixedGuns/200mmHowitzer/howitzer.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "baha37mmCIWS",
+      "source": "BDArmoryExtended/Parts/HeavyCIWS/CIWS.cfg",
+      "axes": [
+        [
+          "AKS37-6",
+          "Rotor"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "baha37mmTurret",
+      "source": "BDArmoryExtended/Parts/HeavyCIWS/turret.cfg",
+      "axes": [
+        [
+          "AKS37",
+          "Rotor"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "bahaCIMS",
+      "source": "BDArmoryExtended/Parts/MissileTurret/part.cfg",
+      "axes": [
+        [
+          "Mount",
+          "missileTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "duplicateCandidate": true,
+      "errors": [
+        "FileNotFoundError: Model.mu"
+      ],
+      "resolved": [
+        [
+          false,
+          false
+        ]
+      ],
+      "colliders": {},
+      "movingMeshes": 0
+    },
+    {
+      "name": "bahaCIMS",
+      "source": "BDArmoryExtended/Parts/MissileTurret/CIMS/part.cfg",
+      "axes": [
+        [
+          "Mount",
+          "missileTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 4,
+        "pitch": 3
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "bahaGMLR",
+      "source": "BDArmoryExtended/Parts/MissileTurret/GMLR/part.cfg",
+      "axes": [
+        [
+          "YawTransform",
+          "PitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "BahaJernasReloadable",
+      "source": "BDArmoryExtended/Parts/MissileTurret/Jernas/Reloadablejernas.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ],
+        [
+          "radarYaw",
+          "radarPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 3,
+        "pitch": 1
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "bahaSingleGMLR",
+      "source": "BDArmoryExtended/Parts/MissileTurret/SingleGMLR/part.cfg",
+      "axes": [
+        [
+          "Mount",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 2,
+        "pitch": 2,
+        "base": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "bahaSmallMissileTurret",
+      "source": "BDArmoryExtended/Parts/MissileTurret/TwinLauncher/part.cfg",
+      "axes": [
+        [
+          "Mount",
+          "Arms"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "bahaAPS",
+      "source": "BDArmoryExtended/Parts/Palash/part.cfg",
+      "axes": [
+        [
+          "Mount",
+          "Barrels"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "PointDefenseMG",
+      "source": "BDArmoryExtended/Parts/PointDefenseMG/PDMG.cfg",
+      "axes": [
+        [
+          "Mount",
+          "BallTurret"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "directoryModel": "PDC.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "baha_Torplauncher",
+      "source": "BDArmoryExtended/Parts/TorpedoLauncher/torpedoLauncher.cfg",
+      "axes": [
+        [
+          "YawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 6
+      },
+      "movingMeshes": 1
+    },
+    {
+      "name": "RAMLauncherTurret",
+      "source": "BDArmoryRefurbished/MalFuncIndustries/Parts/MK49 RAM/RAM.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "thephalanx",
+      "source": "BDArmoryRefurbished/MalFuncIndustries/Parts/RAMShare/Phalanx.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 3
+      },
+      "movingMeshes": 14
+    },
+    {
+      "name": "SEARAMLauncherTurret",
+      "source": "BDArmoryRefurbished/MalFuncIndustries/Parts/RAMShare/SEARAM.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "STIRradar",
+      "source": "BDArmoryRefurbished/MalFuncIndustries/Parts/STIR/STIRradar.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "PEW-BMP2",
+      "source": "BDArmoryRefurbished/PEW/Parts/BMP2/BMP2.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 2,
+        "pitch": 2
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "PEW-Bradley-TOW",
+      "source": "BDArmoryRefurbished/PEW/Parts/Bradley/Bradley-TOW.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ],
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 4
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "PEW-Bradley",
+      "source": "BDArmoryRefurbished/PEW/Parts/Bradley/Bradley.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 4
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "Challenger299Turret",
+      "source": "BDArmoryRefurbished/PEW/Parts/Challenger2/Challenger.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "Eland90BTurret",
+      "source": "BDArmoryRefurbished/PEW/Parts/Eland90/Eland90B.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 4,
+        "pitch": 2
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "PEW-mk19",
+      "source": "BDArmoryRefurbished/PEW/Parts/GrenadeLauncher/mk19.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 3
+      },
+      "movingMeshes": 23
+    },
+    {
+      "name": "KAD_AA_DD_100x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_DD_100x2/KAD_AA_DD_100x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_AA_DD_100x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_DD_100x2/KAD_AA_DD_100x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_AA_MG_20FlaK38x4_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_20FlaK38x4/KAD_AA_MG_20FlaK38x4_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "NAS_AA_MG_20FlaK38x4_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_20FlaK38x4/KAD_AA_MG_20FlaK38x4_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "KAD_AA_MG_20Oerlikonx2_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_20Oerlikonx2/KAD_AA_MG_20Oerlikonx2_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "NAS_AA_MG_20Oerlikonx2_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_20Oerlikonx2/KAD_AA_MG_20Oerlikonx2_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "KAD_AA_MG_25Type96x3_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_25Type96x3/KAD_AA_MG_25Type96x3_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1,
+        "base": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "NAS_AA_MG_25Type96x3_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_25Type96x3/KAD_AA_MG_25Type96x3_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1,
+        "base": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "KAD_AA_MG_37Breda_RM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_37Breda/KAD_AA_MG_37Breda_RM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_AA_MG_37Breda_RM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_37Breda/KAD_AA_MG_37Breda_RM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_AA_MG_37SKC30_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_37SKC30/KAD_AA_MG_37SKC30_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "NAS_AA_MG_37SKC30_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_37SKC30/KAD_AA_MG_37SKC30_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "KAD_AA_MG_40Boforsx2_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_40Boforsx2/KAD_AA_MG_40Boforsx2_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 3,
+        "base": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "NAS_AA_MG_40Boforsx2_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_40Boforsx2/KAD_AA_MG_40Boforsx2_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 3,
+        "base": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "KAD_AA_MG_40Boforsx4_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_40Boforsx4/KAD_AA_MG_40Boforsx4_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "NAS_AA_MG_40Boforsx4_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_40Boforsx4/KAD_AA_MG_40Boforsx4_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "NAS_AA_MG_28_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_40Boforsx4/KAD_AA_MG_40Boforsx4_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "KAD_AA_MG_50M2HBx2_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_50M2HBx2/KAD_AA_MG_50M2HBx2_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 2,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "NAS_AA_MG_50M2HBx2_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_50M2HBx2/KAD_AA_MG_50M2HBx2_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 2,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "KAD_AA_MG_66K_SN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_66K/KAD_AA_MG_66K_SN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "NAS_AA_MG_66K_SN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_66K/KAD_AA_MG_66K_SN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "KAD_AA_MG_DShK1938_SN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_DShK1938/KAD_AA_MG_DShK1938_SN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1,
+        "base": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "NAS_AA_MG_DShK1938_SN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_DShK1938/KAD_AA_MG_DShK1938_SN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1,
+        "base": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "KAD_AA_MG_QF2pdrx8_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_QF2pdrx8/KAD_AA_MG_QF2pdrx8_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "NAS_AA_MG_QF2pdrx8_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_MG_QF2pdrx8/KAD_AA_MG_QF2pdrx8_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "KAD_AA_SC_105SKC33_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_SC_105SKC33/KAD_AA_SC_105SKC33_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_AA_SC_105SKC33_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_SC_105SKC33/KAD_AA_SC_105SKC33_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_AA_SC_3inchMark21_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_SC_3inchMark21/KAD_AA_SC_3inchMark21_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_AA_SC_3inchMark21_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_SC_3inchMark21/KAD_AA_SC_3inchMark21_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_AA_SC_5inchMark13_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_SC_3inchMark21/KAD_AA_SC_3inchMark21_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_AA_SC_90A1938_RM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_SC_90A1938/KAD_AA_SC_90A1938_RM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_AA_SC_90A1938_RM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/AA_SC_90A1938/KAD_AA_SC_90A1938_RM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_BB_356x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_356x2/KAD_BB_356x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 3,
+        "base": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "NAS_BB_356x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_356x2/KAD_BB_356x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 3,
+        "base": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "KAD_BB_380M1935x4_FNFL",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_380M1935x4/KAD_BB_380M1935x4_FNFL.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_BB_380M1935x4_FNFL",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_380M1935x4/KAD_BB_380M1935x4_FNFL.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_BB_380x2_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_380x2/KAD_BB_380x2_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_BB_380x2_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_380x2/KAD_BB_380x2_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_BB_381x3_RM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_381x3/KAD_BB_381x3_RM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_BB_381x3_RM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_381x3/KAD_BB_381x3_RM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_BB_406x3Mk7_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_406x3Mk7/KAD_BB_406x3Mk7_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 3,
+        "yaw": 5
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "NAS_BB_406x3Mk7_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_406x3Mk7/KAD_BB_406x3Mk7_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 3,
+        "yaw": 5
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "KAD_BB_410x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_410x2/KAD_BB_410x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 4
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "NAS_BB_410x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_410x2/KAD_BB_410x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 4
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "KAD_BB_460x3_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_460x3/KAD_BB_460x3_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 7,
+        "pitch": 3
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "NAS_BB_460x3_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_460x3/KAD_BB_460x3_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 7,
+        "pitch": 3
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "KAD_BB_BL14Mk7x4_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_BL14Mk7x4/KAD_BB_BL14Mk7x4_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_BB_BL14Mk7x4_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_BL14Mk7x4/KAD_BB_BL14Mk7x4_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_BB_BL15Mk1x2_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_BL15Mk1x2/KAD_BB_BL15Mk1x2_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 4,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "NAS_BB_BL15Mk1x2_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_BL15Mk1x2/KAD_BB_BL15Mk1x2_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 4,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "KAD_BB_BL16MkIx3_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_BL16MkIx3/KAD_BB_BL16MkIx3_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_BB_BL16MkIx3_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BB_BL16MkIx3/KAD_BB_BL16MkIx3_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_BC_283x3_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BC_283x3/KAD_BC_283x3_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_BC_283x3_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/BC_283x3/KAD_BC_283x3_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_CA_180B-1-P_SN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CA_180B-1-P/KAD_CA_180B-1-P_SN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "NAS_CA_180B-1-P_SN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CA_180B-1-P/KAD_CA_180B-1-P_SN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "KAD_CA_203x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CA_203x2_IJN/KAD_CA_203x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 4,
+        "yaw": 4
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "NAS_CA_203x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CA_203x2_IJN/KAD_CA_203x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 4,
+        "yaw": 4
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "KAD_CA_203x2_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CA_203x2_KM/KAD_CA_203x2_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_CA_203x2_KM",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CA_203x2_KM/KAD_CA_203x2_KM.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_CA_203x3Mk16_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CA_203x3Mk16/KAD_CA_203x3Mk16_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 3,
+        "yaw": 4
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "NAS_CA_203x3Mk16_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CA_203x3Mk16/KAD_CA_203x3Mk16_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 3,
+        "yaw": 4
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "KAD_CB_12inx3Mk8_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CB_12inx3Mk8/KAD_CB_12inx3Mk8_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 4,
+        "pitch": 6
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "NAS_CB_12inx3Mk8_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CB_12inx3Mk8/KAD_CB_12inx3Mk8_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 4,
+        "pitch": 6
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "KAD_CD_105SKL40_CN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CD_105SKL40/KAD_CD_105SKL40_CN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_CD_105SKL40_CN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CD_105SKL40/KAD_CD_105SKL40_CN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_CL_140x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_140x2/KAD_CL_140x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 3,
+        "pitch": 2
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "NAS_CL_140x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_140x2/KAD_CL_140x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 3,
+        "pitch": 2
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "KAD_CL_152x3Mk16_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_152x3Mk16/KAD_CL_152x3Mk16_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 3,
+        "yaw": 4
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "NAS_CL_152x3Mk16_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_152x3Mk16/KAD_CL_152x3Mk16_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 3,
+        "yaw": 4
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "NAS_CL_152x3B-38_SN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_152x3Mk16/KAD_CL_152x3Mk16_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 3,
+        "yaw": 4
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "KAD_CL_155x3_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_155x3/KAD_CL_155x3_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 4,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "NAS_CL_155x3_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_155x3/KAD_CL_155x3_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 4,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "KAD_CL_BL6inMk21x2_ROCN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_BL6inMk21x2/KAD_CL_BL6inMk21x2_ROCN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_CL_BL6inMk21x2_ROCN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_BL6inMk21x2/KAD_CL_BL6inMk21x2_ROCN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_CL_KN152_ROCN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_KN152/KAD_CL_KN152_ROCN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_CL_KN152_ROCN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/CL_KN152/KAD_CL_KN152_ROCN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_DD_127_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_127/KAD_DD_127_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_DD_127_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_127/KAD_DD_127_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_DD_127x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_127x2_IJN/KAD_DD_127x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_DD_127x2_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_127x2_IJN/KAD_DD_127x2_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_DD_127x2_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_127x2_USN/KAD_DD_127x2_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_DD_127x2_USN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_127x2_USN/KAD_DD_127x2_USN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_DD_130B-2LM_SN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_130B-2LM/KAD_DD_130B-2LM_SN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "NAS_DD_130B-2LM_SN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_130B-2LM/KAD_DD_130B-2LM_SN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "KAD_DD_138M1929x2_FNFL",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_138M1929x2/KAD_DD_138M1929x2_FNFL.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_DD_138M1929x2_FNFL",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_138M1929x2/KAD_DD_138M1929x2_FNFL.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_DD_QF45_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_QF45/KAD_DD_QF45_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "NAS_DD_QF45_RN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/DD_QF45/KAD_DD_QF45_RN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_FD_356FortDrum_USA",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Guns/FD_356FortDrum/KAD_FD_356FortDrum_USA.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "TP_Mk14x5",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Torpedo/Mk14x5/Mk14x5.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 4
+      },
+      "movingMeshes": 1
+    },
+    {
+      "name": "KAD_TP_610x4_IJN",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Torpedo/TP_610x4/KAD_TP_610x4_IJN.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 4
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KAD_B187_turrets",
+      "source": "KerbalAdvancedDefenseReborn/Parts/Turrets/B-187/KADB-187.cfg",
+      "axes": [
+        [
+          "YawTransform",
+          "PitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "59-94",
+      "source": "KerbalField/Parts/CN/59-94/59D.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "89Zjq",
+      "source": "KerbalField/Parts/CN/89Zjq/89Zjq.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "directoryModel": "MG89.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "CH-100MM",
+      "source": "KerbalField/Parts/CN/CH-100MM/CH-100MM.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "directoryModel": "CH100MM.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "HHQ-10Launcher",
+      "source": "KerbalField/Parts/CN/HHQ-10Launcher/HHQ-10Launcher.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "H/PJ-38",
+      "source": "KerbalField/Parts/CN/HPJ-38/HPJ-38.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "HQ-2Launcher",
+      "source": "KerbalField/Parts/CN/HQ-2Launcher/HQ-2Launcher.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "LD2000",
+      "source": "KerbalField/Parts/CN/LD2000/LD2000.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ],
+        [
+          "rotate1",
+          "pitch1"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 3,
+        "yaw": 2
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "PGZ-07",
+      "source": "KerbalField/Parts/CN/PGZ-07/PGZ-07.cfg",
+      "axes": [
+        [
+          "rotate1",
+          "pitch1"
+        ],
+        [
+          "rotate",
+          "pitch"
+        ],
+        [
+          "rotate2",
+          "pitch2"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "directoryModel": "PGZ07.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 2,
+        "pitch": 3
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "PLZ05",
+      "source": "KerbalField/Parts/CN/PLZ05/PLZ05.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "TorpedoLauncher",
+      "source": "KerbalField/Parts/CN/TorpedoLauncher/TorpedoLauncher.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 27
+      },
+      "movingMeshes": 27
+    },
+    {
+      "name": "ZBL09",
+      "source": "KerbalField/Parts/CN/ZBL08/ZBL08.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ],
+        [
+          "rotate2",
+          "pitch2"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 4,
+        "pitch": 4
+      },
+      "movingMeshes": 11
+    },
+    {
+      "name": "ZTZ15_Turret",
+      "source": "KerbalField/Parts/CN/ZTZ-15/ZTZ15_Turret.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "directoryModel": "15LMBT.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "99A2turret",
+      "source": "KerbalField/Parts/CN/ZTZ-99A2/99A2turret.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 2,
+        "base": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "CROWS7.62",
+      "source": "KerbalField/Parts/EU/CROWS762/CROWS7.62.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "FlareCannon",
+      "source": "KerbalField/Parts/EU/FlareCannon/FlareCannon.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 3,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "VickersMG",
+      "source": "KerbalField/Parts/EU/VickersMG/VickersMG.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "repairCandidate": "RBO-CP",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 3
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "LAD-X",
+      "source": "KerbalField/Parts/Others/LAD-X/LAD-X.cfg",
+      "axes": [
+        [
+          "ROTATE",
+          "PITCH"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1
+      },
+      "movingMeshes": 0
+    },
+    {
+      "name": "M50",
+      "source": "KerbalField/Parts/Others/M50/M50.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "T3485",
+      "source": "KerbalField/Parts/Others/T3485/T3485.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "ZIS2",
+      "source": "KerbalField/Parts/Others/ZIS2/ZIS2.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "base": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "2S25turret",
+      "source": "KerbalField/Parts/RU/2S25/2S25turret.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "AK176",
+      "source": "KerbalField/Parts/RU/AK176MA/AK176MA.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "D30",
+      "source": "KerbalField/Parts/RU/D30/D30.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "KORD",
+      "source": "KerbalField/Parts/RU/KORD/KORD.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "base": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "O120",
+      "source": "KerbalField/Parts/RU/O120/O120.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 2
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "Rail176",
+      "source": "KerbalField/Parts/RU/Rail176/Rail176.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 5
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "T14turret",
+      "source": "KerbalField/Parts/RU/T14/T14.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ],
+        [
+          "rotate1",
+          "pitch1"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 3
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "T62M1",
+      "source": "KerbalField/Parts/RU/T62M1/T62M1.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 4,
+        "base": 1
+      },
+      "movingMeshes": 9
+    },
+    {
+      "name": "TU423",
+      "source": "KerbalField/Parts/RU/TU423/TU423.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "CB90MissileLuncher",
+      "source": "KerbalField/Parts/US/CB90MissileLauncher/CB90MissileLauncher.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "directoryModel": "CB90MissileLuncher.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "CROWS",
+      "source": "KerbalField/Parts/US/CROWS/CROWS.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "CROWS-30MM",
+      "source": "KerbalField/Parts/US/CROWS30/CROWS30.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "directoryModel": "CROWS(30MM).mu",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 2
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "M2HB",
+      "source": "KerbalField/Parts/US/M2HB/M2HB.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "TOWL2",
+      "source": "KerbalField/Parts/US/TOWL2/TOWL2.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": true,
+      "robotic": false,
+      "directoryModel": "TOWL.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 4
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "GS-1",
+      "source": "KerbalField/Structural/Other/Gunsight/GS-1.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 3
+      },
+      "movingMeshes": 0
+    },
+    {
+      "name": "kpa127Mod4",
+      "source": "KerbalPowers/Armory/Parts/Turrets/127Mod4/127Mod4.cfg",
+      "axes": [
+        [
+          "YawTransform",
+          "PitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "kpa155Mk51",
+      "source": "KerbalPowers/Armory/Parts/Turrets/155Mk51/155Mk51.cfg",
+      "axes": [
+        [
+          "YawTransform",
+          "PitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 2,
+        "pitch": 3,
+        "yaw": 2
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "kpa40Mk4",
+      "source": "KerbalPowers/Armory/Parts/Turrets/40Mk4/40Mk4.cfg",
+      "axes": [
+        [
+          "YawTransform",
+          "PitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 2
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "kpa57Mk3",
+      "source": "KerbalPowers/Armory/Parts/Turrets/57Mk3/57Mk3.cfg",
+      "axes": [
+        [
+          "YawTransform",
+          "PitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 4,
+        "pitch": 4,
+        "yaw": 4
+      },
+      "movingMeshes": 11
+    },
+    {
+      "name": "kpaLynx",
+      "source": "KerbalPowers/Armory/Parts/Turrets/Lynx/Lynx.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 3,
+        "pitch": 1
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "kpaNeolidas",
+      "source": "KerbalPowers/Armory/Parts/Turrets/Neolidas/Neolidas.cfg",
+      "axes": [
+        [
+          "AimYaw(Multi)",
+          "AimPitch(Multi)"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "kpaOTO76",
+      "source": "KerbalPowers/Armory/Parts/Turrets/OTO76/OTO76.cfg",
+      "axes": [
+        [
+          "YawTransform",
+          "PitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 6,
+        "pitch": 2
+      },
+      "movingMeshes": 9
+    },
+    {
+      "name": "harpGSHTurret",
+      "source": "NKDR/parts/Gun Turret/GSH 23 Turret/GSH 23.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "harpKarl",
+      "source": "NKDR/parts/Gun Turret/Karl/karl.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "harpKompensator",
+      "source": "NKDR/parts/Gun Turret/Kompensator/Kompensator.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 4
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "harpKV2",
+      "source": "NKDR/parts/Gun Turret/KV-2 Turret/KV2.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "harpLAVADTurret",
+      "source": "NKDR/parts/Gun Turret/LAV AD Turret/LAVADTurret.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ],
+        [
+          "aimRotate2",
+          "aimPitch2"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "harpLAV25",
+      "source": "NKDR/parts/Gun Turret/LAV-25 Turret/LAV25.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ],
+        [
+          "yawTransform2",
+          "pitchTransform2"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 5
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "harpM1Howitzer",
+      "source": "NKDR/parts/Gun Turret/M1 Howitzer/M1.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "harpM198Howitzer",
+      "source": "NKDR/parts/Gun Turret/M198/M198.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 3,
+        "yaw": 2
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "harpAtomAnnie",
+      "source": "NKDR/parts/Gun Turret/Nuclear Valentina/nuclearVal.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "harpPaladinTurret",
+      "source": "NKDR/parts/Gun Turret/Paladin/paladinTurret.cfg",
+      "axes": [
+        [
+          "aimRotate",
+          "aimPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "harpRailgun",
+      "source": "NKDR/parts/Gun Turret/Railgun/railgun.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "chaparralTurret",
+      "source": "NKDR/parts/Missile Turret/Chaparral Turret/chaparralTurret.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1,
+        "base": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "davyCrockettLauncher",
+      "source": "NKDR/parts/Missile Turret/Davy Crockett Launcher/davyCrockettLauncher.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "launcherMLRSTurret",
+      "source": "NKDR/parts/Missile Turret/MLRS/launcherMLRS.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "1130",
+      "source": "RBO-CP/Parts/NPP/Parts/Machine Cannons/1130/1130.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ],
+        [
+          "rotate1",
+          "pitch1"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 3,
+        "yaw": 2
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "kpa40Mk5",
+      "source": "RBO-CP/Parts/NPP/Parts/Machine Cannons/40Mk5/40Mk4.cfg",
+      "axes": [
+        [
+          "YawTransform",
+          "PitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 2
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "6s76CIWS",
+      "source": "RBO-CP/Parts/NPP/Parts/Machine Cannons/6S76CIWS/CIWS.cfg",
+      "axes": [
+        [
+          "AKS37-6",
+          "Rotor"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "AK630",
+      "source": "RBO-CP/Parts/NPP/Parts/Machine Cannons/AK630/AK630.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "ShVAK-E",
+      "source": "RBO-CP/Parts/NPP/Parts/Machine Cannons/ShVAK-E/ShVAK-E.cfg",
+      "axes": [
+        [
+          "rotate",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 3
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "37MMAA",
+      "source": "RBO-CP/Parts/NPP/Parts/Naval/AAA/37MMAA/37MMAA.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "5cmFlak",
+      "source": "RBO-CP/Parts/NPP/Parts/Naval/AAA/50MMAA/5cmFlak.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 4,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "76MMFlak",
+      "source": "RBO-CP/Parts/NPP/Parts/Naval/AAA/76MMAA/76mmAA.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ],
+        [
+          "yawTransform2",
+          "pitchTransform2"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 5,
+        "yaw": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "Flak88",
+      "source": "RBO-CP/Parts/NPP/Parts/Naval/AAA/Flak88/Flak88.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1,
+        "base": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "533Quadtubes",
+      "source": "SMI_MissilesLaunchers/Parts/533TorpedoTubes/533Quadtubes.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 11,
+        "yaw": 1
+      },
+      "movingMeshes": 18
+    },
+    {
+      "name": "533Twintubes",
+      "source": "SMI_MissilesLaunchers/Parts/533TorpedoTubes/533Twintubes.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 5,
+        "yaw": 1
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "SLBMLaunchersingle",
+      "source": "SMI_MissilesLaunchers/Parts/BLM-MK1Tube/BLM-MK1Tube.cfg",
+      "axes": [
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 13,
+        "pitch": 1
+      },
+      "movingMeshes": 1
+    },
+    {
+      "name": "EuryaleCIWSAA",
+      "source": "SMI_MissilesLaunchers/Parts/EuryaleCIWSAA/EuryaleCIWSAA.cfg",
+      "axes": [
+        [
+          "GunYaw",
+          "pitchTransform"
+        ],
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 4,
+        "yaw": 3
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "LP10missileTurret",
+      "source": "SMI_MissilesLaunchers/Parts/LP10missileTurret/LP10missileTurret.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 9
+      },
+      "movingMeshes": 9
+    },
+    {
+      "name": "LP10missileTurretS",
+      "source": "SMI_MissilesLaunchers/Parts/LP10missileTurret/LP10missileTurretS.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 6,
+        "pitch": 15
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "LTBM2",
+      "source": "SMI_MissilesLaunchers/Parts/LTBM2/LTBM2.cfg",
+      "axes": [
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 11,
+        "base": 1
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "ZIF101LauncherMK1",
+      "source": "SMI_MissilesLaunchers/Parts/M11ShtormLauncher/ZIF101LauncherMK1.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "ZIF101LauncherMK2",
+      "source": "SMI_MissilesLaunchers/Parts/M11ShtormLauncher/ZIF101LauncherMK2.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 10,
+        "pitch": 3
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "MissileLaunchCannister3",
+      "source": "SMI_MissilesLaunchers/Parts/MissileLaunchCannister3/MissileLaunchCannister3.cfg",
+      "axes": [
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 15,
+        "yaw": 2
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "MissileLaunchCannister6",
+      "source": "SMI_MissilesLaunchers/Parts/MissileLaunchCannister3/MissileLaunchCannister6.cfg",
+      "axes": [
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 15,
+        "yaw": 2
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "MK141GMLS",
+      "source": "SMI_MissilesLaunchers/Parts/MK141GMLS/MK141GMLS.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 25,
+        "pitch": 8
+      },
+      "movingMeshes": 16
+    },
+    {
+      "name": "MK32Launcher",
+      "source": "SMI_MissilesLaunchers/Parts/MK32Launcher/MK32Launcher.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 35
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "MK32Launchersingle",
+      "source": "SMI_MissilesLaunchers/Parts/MK32Launchersingle/MK32Launchersingle.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 2,
+        "pitch": 12
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "RGMLauncherTurret",
+      "source": "SMI_MissilesLaunchers/Parts/RGMLauncher/RGMLauncherTurret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 32,
+        "yaw": 1
+      },
+      "movingMeshes": 55
+    },
+    {
+      "name": "S125Launcher",
+      "source": "SMI_MissilesLaunchers/Parts/S125Launcher/S125Launcher.cfg",
+      "axes": [
+        [
+          "missYaw",
+          "missPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 5,
+        "yaw": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "SMAMk331TLT",
+      "source": "SMI_MissilesLaunchers/Parts/SMAMk331TLT/SMAMk331TLT.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 14
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "UniversalLauncherMK1",
+      "source": "SMI_MissilesLaunchers/Parts/UniversalLauncherMK1/UniversalLauncherMK1.cfg",
+      "axes": [
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 6,
+        "yaw": 2
+      },
+      "movingMeshes": 13
+    },
+    {
+      "name": "AAV7turret20",
+      "source": "SM_AFVs/Parts/AAVturret20/AAVturret20.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "directoryModel": "AAVturret20.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 4
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "AFvalpha17rev1",
+      "source": "SM_AFVs/Parts/AFvalpha3rev16_1/AFvalpha17rev1 .cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 27,
+        "yaw": 9,
+        "pitch": 2
+      },
+      "movingMeshes": 31
+    },
+    {
+      "name": "APC30Cg2A42",
+      "source": "SM_AFVs/Parts/APC30Cg2A42/APC30Cg2A42.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 5,
+        "yaw": 3
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "ArtilleryTurret",
+      "source": "SM_AFVs/Parts/ArtilleryTurret/ArtilleryTurret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 13,
+        "pitch": 3
+      },
+      "movingMeshes": 20
+    },
+    {
+      "name": "BMP75mmTurret",
+      "source": "SM_AFVs/Parts/BMP/BMP75mmTurret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 5,
+        "pitch": 1
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "BradleyActive",
+      "source": "SM_AFVs/Parts/BradleyIFV/BradleyActive.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "GunPitch"
+        ],
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 5,
+        "yaw": 6
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "PlaceAnywhereCoax",
+      "source": "SM_AFVs/Parts/ChallengerHullX/PlaceAnywhereCoax.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "SMsChallengerHullX",
+      "source": "SM_AFVs/Parts/ChallengerHullX/SM_ChallengerHulX.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 17
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "CodTankHull",
+      "source": "SM_AFVs/Parts/CoDTankHull/CodHull.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 13
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "SMsCoDTurret",
+      "source": "SM_AFVs/Parts/CodTurret/CoDTurret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 14,
+        "pitch": 3
+      },
+      "movingMeshes": 18
+    },
+    {
+      "name": "Eland90BTurret",
+      "source": "SM_AFVs/Parts/Eland90/Eland90BTurret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 7,
+        "pitch": 2,
+        "base": 1
+      },
+      "movingMeshes": 15
+    },
+    {
+      "name": "FV510Turret",
+      "source": "SM_AFVs/Parts/FV510/FV510Turret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 9,
+        "pitch": 2,
+        "base": 1
+      },
+      "movingMeshes": 15
+    },
+    {
+      "name": "HVUA30CG",
+      "source": "SM_AFVs/Parts/Humvee/HVUA30CG.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 5,
+        "pitch": 2
+      },
+      "movingMeshes": 10
+    },
+    {
+      "name": "KUB2K12launcher",
+      "source": "SM_AFVs/Parts/KUB2K12/KUB2K12launcher.cfg",
+      "axes": [
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 10,
+        "base": 1
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "Leopard2A6",
+      "source": "SM_AFVs/Parts/Leopard2A6/Leopard2A6Turret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 9,
+        "pitch": 1
+      },
+      "movingMeshes": 15
+    },
+    {
+      "name": "M113GunTurret",
+      "source": "SM_AFVs/Parts/M113/M113Gun.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "M163VADS",
+      "source": "SM_AFVs/Parts/M163VADS/M163VADS.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 5,
+        "pitch": 2
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "M1SM1Hull",
+      "source": "SM_AFVs/Parts/M1SM1/M1SM1Hull.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 12
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "M1SM1Turret",
+      "source": "SM_AFVs/Parts/M1SM1/M1SM1Turret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 24,
+        "pitch": 1
+      },
+      "movingMeshes": 29
+    },
+    {
+      "name": "M2SM2Hull",
+      "source": "SM_AFVs/Parts/M2SM2/M2SM2Hull.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 23
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "m577rev16E",
+      "source": "SM_AFVs/Parts/M577SMRevE/m577rev16E.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 19,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "MissileErektor",
+      "source": "SM_AFVs/Parts/MissileErektor/MissileErektor.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 7
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "ShilkaZSU234turret",
+      "source": "SM_AFVs/Parts/ShilkaZSU/ShilkaZSU234turret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "GunPitch"
+        ],
+        [
+          "RadarYaw",
+          "RadarPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 13,
+        "pitch": 2
+      },
+      "movingMeshes": 14
+    },
+    {
+      "name": "t80TankHull",
+      "source": "SM_AFVs/Parts/T80Hull/t80Hull.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 17
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "SMsT80Turret",
+      "source": "SM_AFVs/Parts/T80Turret/T80Turret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 8,
+        "pitch": 1
+      },
+      "movingMeshes": 13
+    },
+    {
+      "name": "T90FGturret",
+      "source": "SM_AFVs/Parts/T90FG/T90Turret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 19
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "SMTunguskaAAMT",
+      "source": "SM_AFVs/Parts/TunguskaAAMT/TunguskaAAMT.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ],
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "directoryModel": "TunguskaAAms.mu",
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 4,
+        "yaw": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "MiniBot16S",
+      "source": "SM_Armory/Extras/SM_SecuBots/MiniBot16S/MiniBot16S.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 6,
+        "pitch": 3,
+        "yaw": 4
+      },
+      "movingMeshes": 19
+    },
+    {
+      "name": "SecuBot16",
+      "source": "SM_Armory/Extras/SM_SecuBots/SecuBot16/SecuBot16.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 6,
+        "pitch": 3,
+        "yaw": 6
+      },
+      "movingMeshes": 21
+    },
+    {
+      "name": "SecuBot16bad",
+      "source": "SM_Armory/Extras/SM_SecuBots/SecuBot16bad/SecuBot16bad.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 6,
+        "pitch": 3,
+        "yaw": 4
+      },
+      "movingMeshes": 16
+    },
+    {
+      "name": "GUSFS",
+      "source": "SM_Armory/Parts/Assets/GUsFS/GUSFS.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "105DerpGun",
+      "source": "SM_Armory/Parts/Config/105DerpGun.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "122RocketTurret",
+      "source": "SM_Armory/Parts/Config/122RocketTurret.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 39
+    },
+    {
+      "name": "17thcCannon",
+      "source": "SM_Armory/Parts/Config/17thcCannon.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 3,
+        "pitch": 1
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "1902FR75",
+      "source": "SM_Armory/Parts/Config/1902FR75.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 11,
+        "pitch": 2
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "1904RU76",
+      "source": "SM_Armory/Parts/Config/1904RU76.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 3,
+        "base": 9
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "30mmRotaryCannon",
+      "source": "SM_Armory/Parts/Config/30mmRotaryCannon.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "AK100a18",
+      "source": "SM_Armory/Parts/Config/AK100a18.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "AK130turret",
+      "source": "SM_Armory/Parts/Config/AK130turret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 2,
+        "pitch": 2
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "AK230",
+      "source": "SM_Armory/Parts/Config/AK230.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 2,
+        "pitch": 2
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "M577APCMG2",
+      "source": "SM_Armory/Parts/Config/APCDualGattling.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 3
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "M577APCMG1",
+      "source": "SM_Armory/Parts/Config/APCSingle.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "ASROC1rocketTurret",
+      "source": "SM_Armory/Parts/Config/ASROC1.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "ASROC2rocketTurret",
+      "source": "SM_Armory/Parts/Config/ASROC2.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 44
+    },
+    {
+      "name": "BushmasterMK46",
+      "source": "SM_Armory/Parts/Config/BushmasterMK46.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 7,
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "APCDual105Turret",
+      "source": "SM_Armory/Parts/Config/dual105.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "Dual110Turret",
+      "source": "SM_Armory/Parts/Config/Dual110Turret.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1,
+        "yaw": 5
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "EuryaleCIWSAA",
+      "source": "SM_Armory/Parts/Config/EuryaleCIWSAA.cfg",
+      "axes": [
+        [
+          "GunYaw",
+          "pitchTransform"
+        ],
+        [
+          "MissYaw",
+          "MissPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 4,
+        "yaw": 3
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "GB4inNavalGun",
+      "source": "SM_Armory/Parts/Config/GB4inNavalGun.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Piitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "GKBDAcMK16X",
+      "source": "SM_Armory/Parts/Config/GKBDAcMK16X.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ],
+        [
+          "missileYaw",
+          "missilePitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 7,
+        "yaw": 1
+      },
+      "movingMeshes": 18
+    },
+    {
+      "name": "GOCG75revA",
+      "source": "SM_Armory/Parts/Config/GOCG75_revA.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 5
+      },
+      "movingMeshes": 14
+    },
+    {
+      "name": "gunshipTurret",
+      "source": "SM_Armory/Parts/Config/gunshipTurret.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 4
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "GustavnoBase",
+      "source": "SM_Armory/Parts/Config/GustavX1.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 3
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "GustavX2",
+      "source": "SM_Armory/Parts/Config/GustavX2.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 8
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "HeavyArtyS",
+      "source": "SM_Armory/Parts/Config/HAa7416.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "HeavyArtyT",
+      "source": "SM_Armory/Parts/Config/HDual105s.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2,
+        "base": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "HeavyFieldGun",
+      "source": "SM_Armory/Parts/Config/HeavyFieldGun.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 12,
+        "yaw": 1,
+        "pitch": 3
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "IBArty16",
+      "source": "SM_Armory/Parts/Config/IBArty16.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "BL14inMarkVII",
+      "source": "SM_Armory/Parts/Config/KG5_14inch.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 4,
+        "yaw": 6
+      },
+      "movingMeshes": 11
+    },
+    {
+      "name": "LAWSbare",
+      "source": "SM_Armory/Parts/Config/LAWS b.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 9
+    },
+    {
+      "name": "LAWS",
+      "source": "SM_Armory/Parts/Config/LAWS.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 8,
+        "pitch": 2,
+        "yaw": 1
+      },
+      "movingMeshes": 9
+    },
+    {
+      "name": "LewisTurretSingle",
+      "source": "SM_Armory/Parts/Config/LewisTurretSingle.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "M2TurretedHMG",
+      "source": "SM_Armory/Parts/Config/M2Turreted.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 3
+      },
+      "movingMeshes": 7
+    },
+    {
+      "name": "MAC30revB",
+      "source": "SM_Armory/Parts/Config/MAC30revB.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "MG9142DMiniGunpod",
+      "source": "SM_Armory/Parts/Config/MG914.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 2,
+        "pitch": 3
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "MK6-16",
+      "source": "SM_Armory/Parts/Config/MK6-16.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 3,
+        "yaw": 7
+      },
+      "movingMeshes": 9
+    },
+    {
+      "name": "MortarA",
+      "source": "SM_Armory/Parts/Config/Mortar_A.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 1
+    },
+    {
+      "name": "JagTigerPAK44",
+      "source": "SM_Armory/Parts/Config/PaK44L55.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 2
+    },
+    {
+      "name": "Project205MissileLauncher",
+      "source": "SM_Armory/Parts/Config/Project205MissileLauncher.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 16
+      },
+      "movingMeshes": 0
+    },
+    {
+      "name": "QF47120x2",
+      "source": "SM_Armory/Parts/Config/QF47120x2.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 3
+    },
+    {
+      "name": "QF525NavalTurret",
+      "source": "SM_Armory/Parts/Config/QF525NavalTurret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "Quad40Bofors",
+      "source": "SM_Armory/Parts/Config/Quad40Bofors.cfg",
+      "axes": [
+        [
+          "Rotate",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "4X50CalMK2",
+      "source": "SM_Armory/Parts/Config/Quad50.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "Radial30gatling",
+      "source": "SM_Armory/Parts/Config/Radial30gatling.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 4
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "Railgunturret",
+      "source": "SM_Armory/Parts/Config/Railgunturret.cfg",
+      "axes": [
+        [
+          "yaw",
+          "pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 2,
+        "pitch": 1
+      },
+      "movingMeshes": 8
+    },
+    {
+      "name": "RGMLauncherTurret",
+      "source": "SM_Armory/Parts/Config/RGMLauncherTurret.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 32,
+        "yaw": 1
+      },
+      "movingMeshes": 55
+    },
+    {
+      "name": "S125Launcher",
+      "source": "SM_Armory/Parts/Config/S125Launcher.cfg",
+      "axes": [
+        [
+          "missYaw",
+          "missPitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 5,
+        "yaw": 1
+      },
+      "movingMeshes": 6
+    },
+    {
+      "name": "Single30TurretAlpha",
+      "source": "SM_Armory/Parts/Config/Single30Ball.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "yaw": 1
+      },
+      "movingMeshes": 4
+    },
+    {
+      "name": "SSAMCIWS",
+      "source": "SM_Armory/Parts/Config/SSAM.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 4
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "TankChainGun",
+      "source": "SM_Armory/Parts/Config/TankChainGun.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 4
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "ThemisCIWSAA",
+      "source": "SM_Armory/Parts/Config/ThemisCIWSAA.cfg",
+      "axes": [
+        [
+          "gunYaw",
+          "gunPitch"
+        ],
+        [
+          "missileYaw",
+          "missilePitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 8,
+        "yaw": 6
+      },
+      "movingMeshes": 21
+    },
+    {
+      "name": "UBoat105revA",
+      "source": "SM_Armory/Parts/Config/UBoat105.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "yaw": 1,
+        "pitch": 3
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "UD4MinigunBallTurret",
+      "source": "SM_Armory/Parts/Config/UD4Ball.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "UDAVrocketTurret",
+      "source": "SM_Armory/Parts/Config/UDAV181.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 1,
+        "yaw": 1
+      },
+      "movingMeshes": 12
+    },
+    {
+      "name": "V2LauncherTurret",
+      "source": "SM_Armory/Parts/Config/V2Launcher.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 23,
+        "yaw": 1
+      },
+      "movingMeshes": 23
+    },
+    {
+      "name": "V2LauncherFixed",
+      "source": "SM_Armory/Parts/Config/V2Launcher.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 9
+      },
+      "movingMeshes": 13
+    },
+    {
+      "name": "VLauncherType3NoBase",
+      "source": "SM_Armory/Parts/Config/VLauncher.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": true,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "pitch": 17,
+        "yaw": 1
+      },
+      "movingMeshes": 19
+    },
+    {
+      "name": "X32ABLSM",
+      "source": "SM_Armory/Parts/Config/X32ABL.cfg",
+      "axes": [
+        [
+          "Yaw",
+          "Pitch"
+        ]
+      ],
+      "lockedSurface": true,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 4,
+        "yaw": 1
+      },
+      "movingMeshes": 5
+    },
+    {
+      "name": "GeneralDynamicsXM301",
+      "source": "SM_Armory/Parts/Config/XM301P.cfg",
+      "axes": [
+        [
+          "yawTransform",
+          "pitchTransform"
+        ]
+      ],
+      "lockedSurface": false,
+      "missileMount": false,
+      "robotic": false,
+      "resolved": [
+        [
+          true,
+          true
+        ]
+      ],
+      "colliders": {
+        "base": 1,
+        "pitch": 2
+      },
+      "movingMeshes": 11
+    }
+  ]
+}
