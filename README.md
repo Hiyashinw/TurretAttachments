@@ -16,7 +16,6 @@ Attach seats, cockpits, fuel tanks, VLS pods, radars, secondary turrets, and dec
 - **Follow camera & stock IVA:** External camera automatically tracks the moving subtree when the active control point sits inside it, or pin any mount row manually. Stock IVA remains untouched.
 - **Relative mouse manual aiming:** Prevents cursor edge-clamping in follow and IVA views, holds world aim direction while the camera turns, and draws a cyan fallback reticle when a missile turret lacks BDA's native marker.
 - **Physical mount protection:** Preserves live turret mount joints across deck `Part.PromoteToPhysicalPart` rebuilds (with `0Harmony`) and advertises active boundaries via `IJointLockState`.
-- **Bilingual UI:** Supports **English (`en-us`)** and **Simplified Chinese (`zh-cn`)**, following KSP's language setting automatically.
 
 ## Dependencies
 
@@ -24,7 +23,7 @@ Attach seats, cockpits, fuel tanks, VLS pods, radars, secondary turrets, and dec
 - **Target mod:** **BDArmory** (`ModuleTurret` and subclasses, discovered via reflection with no hard DLL reference; tested against `1.13.1`).
 - **Strongly recommended (soft dependency):** **Harmony 2 (`0Harmony`)** already loaded in `GameData` (tested against `2.2.1`). Required for physical mount protection, automatic external camera rotation, and manual aim ray/cursor compensation. Without it, existing valid joints are still driven, while those three features remain disabled.
 - **Not required:** **ModuleManager** is not required. Direct assembly references are KSP, Unity, and .NET Framework 4.8 only.
-- **Tested alongside:** **Kerbal Joint Reinforcement (KJR)** (`3.7.2`) and **RBO-Servo** (`0.2.0`).
+- **Tested alongside:** **Kerbal Joint Reinforcement (KJR)** (`3.7.2`).
 
 ## Installation
 
