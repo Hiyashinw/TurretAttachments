@@ -73,7 +73,7 @@ function Write-CheckedArchive([string]$file, [string[]]$paths) {
     } finally { $zip.Dispose() }
     Write-Output "Verified $file ($($paths.Count) files)"
 }
-$source = @('LICENSE','README.md','README.zh-CN.md','build.ps1','Localization/en-us.cfg','Localization/zh-cn.cfg','src/TurretAttachments.csproj','tests/Verify-Static.ps1','tests/inventory.py')
+$source = @('LICENSE','README.md','README.zh-CN.md','docs/showcase.jpg','build.ps1','Localization/en-us.cfg','Localization/zh-cn.cfg','src/TurretAttachments.csproj','tests/Verify-Static.ps1','tests/inventory.py')
 $source += @(Get-ChildItem -LiteralPath "$root\src" -Filter '*.cs' -File | Sort-Object Name | ForEach-Object { 'src/' + $_.Name })
 if ($StaticChecks -or ((Test-Path -LiteralPath "$root\artifacts\static.json") -and (Test-Path -LiteralPath "$root\artifacts\inventory.json"))) {
     $source += @('artifacts/static.json','artifacts/inventory.json')
@@ -84,7 +84,8 @@ Write-CheckedArchive "$dist\$base-KSP1.12.5.zip" @(
     'GameData/TurretAttachments/Localization/zh-cn.cfg',
     'GameData/TurretAttachments/LICENSE',
     'README.md',
-    'README.zh-CN.md'
+    'README.zh-CN.md',
+    'docs/showcase.jpg'
 )
 Write-CheckedArchive "$dist\$base-source.zip" $source
 Get-FileHash -LiteralPath "$dist\$base-KSP1.12.5.zip","$dist\$base-source.zip" | ForEach-Object {
