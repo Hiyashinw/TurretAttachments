@@ -6,7 +6,7 @@
 
 ![炮塔挂载实机效果](docs/showcase.png)
 
-*示例载具：装甲炮塔上直接挂载了光电瞄准吊舱、雷达罩、搜索雷达桅杆、烟雾弹发射器，以及正在发射导弹的侧挂发射架。*
+*示例载具：装甲炮塔上直接挂载了光电瞄准吊舱、烟雾弹发射器，以及正在发射导弹的侧挂发射架。*
 
 ## 功能
 
@@ -68,7 +68,6 @@
 
 - **关节与层级：** 保留原版 `PartJoint` 与断裂阈值，仅驱动通往挂件的原版关节，普通下游零件通过原有关节传递运动。无独立刚体的装饰件由根变换和其下第一层物理连接跟随，并同步更新整棵子树的 `orgPos`/`orgRot` 供存档、打包和 IVA 使用。
 - **甲板连接保护：** 通过 `0Harmony` 钩住 `Part.PromoteToPhysicalPart`，仅在临时重建清单中跳过已有有效炮塔关节的挂件分支，不影响炮塔本体、同级零件和原始零件树。避免用手动支撑杆或强制加固跨接活动挂件与船体。
-- **RBO-Servo 与排除范围：** 不修改 RBO-Servo 的弹簧、求解器、伺服支撑关节或 Harmony 补丁。原版机械臂、伺服器、铰链、使用这些机构的 `ModuleCustomTurret`、支撑杆、发射夹，以及由 `MissileTurret` 直接接管的 `MissileLauncher` 不会作为普通活动挂件接管。可让 RBO-Servo 驱动炮塔下方的底座，由本插件处理炮塔上方的挂件。
 - **日志标识：**
   - `[TurretAttachments] Manual camera ray / cursor hooks: 3` 表示手动瞄准的三个调用点均已注册。
   - `Physical mount protection enabled` 表示连接保护注册成功；`Preserved mounted joints during part promotion` 在首次保留挂件时输出。
