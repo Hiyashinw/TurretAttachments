@@ -178,8 +178,12 @@ namespace TurretAttachments
             {
                 var h = Active[i];
                 if (!h || !h.part || !h.ready) { Active.RemoveAt(i); continue; }
-                if (!h.isActiveAndEnabled) continue;
-                if (flight && (!h.vessel || !h.vessel.loaded || h.vessel.packed || h.part.packed)) continue;
+                if (!h.isActiveAndEnabled ||
+                    (flight && (!h.vessel || !h.vessel.loaded || h.vessel.packed || h.part.packed)))
+                {
+                    if (flight) foreach (var m in h.Children) m.Suspend();
+                    continue;
+                }
                 if (h.dirty || h.childCount != h.part.children.Count || Time.frameCount >= h.nextCheck)
                 {
                     h.nextCheck = Time.frameCount + (flight ? 90 : 24);

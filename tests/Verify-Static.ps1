@@ -93,6 +93,11 @@ try {
     Confirm-IL (Get-MethodIL $plugin $entry Tick) @('Vessel::loaded','Vessel::packed','Part::packed','Part::parent','Mount::Advance') 'Packed and detached guards'
     Confirm-IL (Get-MethodIL $plugin TurretAttachments.Mount Advance) @('Boundary::Ready','Boundary::Apply','Frame::Step','::physicalSignificance','::orgRot','::orgPos','::MoveDescendants') 'Follow under physics'
     $tick = Get-MethodIL $plugin TurretAttachments.Mount Advance
+    Confirm-IL $tick @('Mount::tracking','Frame::JumpedFrom','Mount::lastAxis') 'Continuous tracking separate from reacquisition'
+    Confirm-IL (Get-MethodIL $plugin $entry Tick) @('Mount::Suspend') 'Suspend tracking before unpack'
+    Confirm-IL (Get-MethodIL $plugin TurretAttachments.Bearing Apply) @('Frame::JointRate','::set_targetAngularVelocity') 'Joint follows axis velocity'
+    Confirm-IL (Get-MethodIL $plugin TurretAttachments.Frame JointRate) @('Quaternion::Inverse','Mathf::Atan2','Mathf::Abs') 'Shortest arc in drive coordinates'
+    Confirm-IL (Get-MethodIL $plugin TurretAttachments.Bearing Restore) @('Bearing::originalRate','::set_targetAngularVelocity') 'Restore previous joint velocity target'
     Assert-Inspection ($tick.IndexOf('Mount::driving') -ge 0 -and $tick.IndexOf('Mount::driving') -lt $tick.IndexOf('Boundary::Ready') -and
         $tick.LastIndexOf('Mount::driving') -gt $tick.IndexOf('Boundary::Apply')) 'Reset active drive before validating and set only after applying'
     Confirm-IL (Get-MethodIL $plugin TurretAttachments.Mount get_IsMoving) @('Mount::driving','Mount::get_Axis') 'Camera requires a live mount'

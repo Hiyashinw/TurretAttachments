@@ -19,6 +19,8 @@ namespace TurretAttachments
         private readonly RotationDriveMode driveMode;
         private readonly JointDrive slerp, servo;
         private readonly Quaternion rotation;
+        private readonly Vector3 originalRate;
+        private Quaternion previousTarget = Quaternion.identity;
 
         internal Bearing(Part p, ConfigurableJoint j, Frame current)
         {
@@ -36,6 +38,7 @@ namespace TurretAttachments
             driveMode = j.rotationDriveMode;
             slerp = j.slerpDrive;
             rotation = j.targetRotation;
+            originalRate = j.targetAngularVelocity;
             float inertia = Mathf.Clamp(p.rb.inertiaTensor.magnitude +
                 p.rb.mass * (p.rb.centerOfMass - j.anchor).sqrMagnitude, 0.04f, 10000f);
             servo = new JointDrive {
@@ -74,6 +77,11 @@ namespace TurretAttachments
             var turn = pose.R * Quaternion.Inverse(initial.R);
             var anchor = pose.P + turn * (originalAnchor - initial.P);
             var target = Frame.JointTarget(basis, reference, turn * reference);
+            // Match the damping target to the moving axis instead of braking
+            // toward zero while the turret is still traversing.
+            var rate = Frame.JointRate(previousTarget, target, Time.fixedDeltaTime);
+            previousTarget = target;
+            if (!j.targetAngularVelocity.Equals(rate)) j.targetAngularVelocity = rate;
             if ((j.connectedAnchor - anchor).sqrMagnitude > 1e-12f) j.connectedAnchor = anchor;
             if (!j.targetRotation.Equals(target)) j.targetRotation = target;
         }
@@ -83,6 +91,7 @@ namespace TurretAttachments
             if (!Joint || !owner || !bodyPart || !parent || Joint.connectedBody != parent ||
                 bodyPart.attachJoint != owner || !owner.joints.Contains(Joint)) return;
             Joint.targetRotation = rotation;
+            Joint.targetAngularVelocity = originalRate;
             Joint.connectedAnchor = originalAnchor;
             Joint.autoConfigureConnectedAnchor = auto;
             Joint.slerpDrive = slerp;

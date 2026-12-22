@@ -22,12 +22,18 @@ namespace TurretAttachments
         internal bool Near(Frame other) => (P - other.P).sqrMagnitude < 1e-12f &&
             Quaternion.Angle(R, other.R) < 0.001f;
 
+        // Single-tick discontinuities (a reset to standby or a replaced pivot),
+        // measured at the turret axis, never at the end of a long mounting arm.
+        internal bool JumpedFrom(Frame previous) =>
+            Quaternion.Angle(previous.R, R) > 45f || (previous.P - P).sqrMagnitude > 4f;
+
         // Avoid applying a full saved traverse in one physics step on reload.
-        internal Frame Step(Frame target, float dt)
+        internal Frame Step(Frame target, float dt, out bool reached)
         {
             float f = Mathf.Min(1f, Mathf.Min(240f * dt / Mathf.Max(0.0001f, Quaternion.Angle(R, target.R)),
                 25f * dt / Mathf.Max(0.0001f, (target.P - P).magnitude)));
-            return f >= 1f ? target : new Frame(Vector3.Lerp(P, target.P, f), Quaternion.Slerp(R, target.R, f));
+            reached = f >= 1f;
+            return reached ? target : new Frame(Vector3.Lerp(P, target.P, f), Quaternion.Slerp(R, target.R, f));
         }
 
         internal static Quaternion JointBasis(Vector3 axis, Vector3 secondary)
@@ -40,6 +46,18 @@ namespace TurretAttachments
         }
         internal static Quaternion JointTarget(Quaternion basis, Quaternion initial, Quaternion desired) =>
             Quaternion.Inverse(basis) * (Quaternion.Inverse(desired) * initial) * basis;
+
+        // Differentiate the actual drive target in joint space. Use the short
+        // arc even when equivalent quaternion representations change sign.
+        internal static Vector3 JointRate(Quaternion before, Quaternion after, float dt)
+        {
+            var delta = after * Quaternion.Inverse(before);
+            var v = new Vector3(delta.x, delta.y, delta.z);
+            float sine = v.magnitude;
+            if (dt <= 0f || sine < 1e-6f) return Vector3.zero;
+            float angle = 2f * Mathf.Atan2(sine, Mathf.Abs(delta.w));
+            return v * (angle * (delta.w < 0f ? -1f : 1f) / (sine * dt));
+        }
     }
 
     internal enum Follow { Automatic, Yaw, Full, Fixed }

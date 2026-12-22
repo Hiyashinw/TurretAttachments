@@ -74,6 +74,7 @@ function Write-CheckedArchive([string]$file, [string[]]$paths) {
     Write-Output "Verified $file ($($paths.Count) files)"
 }
 $source = @('LICENSE','README.md','README.zh-CN.md','docs/showcase.jpg','build.ps1','Localization/en-us.cfg','Localization/zh-cn.cfg','src/TurretAttachments.csproj','tests/Verify-Static.ps1','tests/inventory.py')
+$source += 'tests/verify_tracking.py'
 $source += @(Get-ChildItem -LiteralPath "$root\src" -Filter '*.cs' -File | Sort-Object Name | ForEach-Object { 'src/' + $_.Name })
 if ($StaticChecks -or ((Test-Path -LiteralPath "$root\artifacts\static.json") -and (Test-Path -LiteralPath "$root\artifacts\inventory.json"))) {
     $source += @('artifacts/static.json','artifacts/inventory.json')

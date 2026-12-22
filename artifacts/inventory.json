@@ -6,14 +6,7 @@
     "uniqueNames": 305,
     "multiple": 19,
     "missileMounts": 59,
-    "servoOverlap": 0,
-    "modelsRead": 260,
-    "modelReadErrors": 1,
-    "bothAxes": 329,
-    "oneAxis": 0,
-    "noAxis": 1,
-    "movingCollider": 299,
-    "noAttachableCollider": 1
+    "servoOverlap": 0
   },
   "examples": [
     {
@@ -67,17 +60,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "MG131zTurret",
@@ -90,19 +73,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "bahaGatlingGun",
@@ -115,18 +86,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "bahaABL",
@@ -139,18 +99,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "bahaGoalKeeper",
@@ -167,22 +116,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 9
-      },
-      "movingMeshes": 21
+      "robotic": false
     },
     {
       "name": "scanLockRadar1",
@@ -195,17 +129,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "bahaH70Turret",
@@ -218,18 +142,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 41
+      "robotic": false
     },
     {
       "name": "bahaM102Howitzer",
@@ -242,18 +155,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "base": 1
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "bahaM230ChainGun",
@@ -266,18 +168,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "base": 1
-      },
-      "movingMeshes": 20
+      "robotic": false
     },
     {
       "name": "missileTurretTest",
@@ -294,22 +185,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 3,
-        "pitch": 1
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "bahaOMillennium",
@@ -322,17 +198,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "patriotLauncherTurret",
@@ -345,18 +211,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 5
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "bahaSidamTurret",
@@ -369,18 +224,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 2,
-        "pitch": 6
-      },
-      "movingMeshes": 14
+      "robotic": false
     },
     {
       "name": "towLauncherTurret",
@@ -393,18 +237,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "baha100mmTurret",
@@ -417,18 +250,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "baha130mmTurret",
@@ -441,18 +263,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "baha76mmTurret",
@@ -465,18 +276,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "baha57mmTurret",
@@ -489,18 +289,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "baha105mmGun",
@@ -513,17 +302,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 3
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "baha105mmRCL",
@@ -536,18 +315,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "directoryModel": "RCL.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "baha120mmGunLong",
@@ -560,17 +328,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "baha120mmGun",
@@ -583,17 +341,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "baha155mmHowitzer",
@@ -606,17 +354,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "baha203mmHowitzer",
@@ -629,17 +367,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "baha37mmCIWS",
@@ -652,19 +380,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "baha37mmTurret",
@@ -677,18 +393,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "bahaCIMS",
@@ -701,19 +406,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "duplicateCandidate": true,
-      "errors": [
-        "FileNotFoundError: Model.mu"
-      ],
-      "resolved": [
-        [
-          false,
-          false
-        ]
-      ],
-      "colliders": {},
-      "movingMeshes": 0
+      "robotic": false
     },
     {
       "name": "bahaCIMS",
@@ -726,18 +419,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 4,
-        "pitch": 3
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "bahaGMLR",
@@ -750,19 +432,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "BahaJernasReloadable",
@@ -779,22 +449,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 3,
-        "pitch": 1
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "bahaSingleGMLR",
@@ -807,19 +462,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 2,
-        "pitch": 2,
-        "base": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "bahaSmallMissileTurret",
@@ -832,19 +475,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "bahaAPS",
@@ -857,18 +488,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "PointDefenseMG",
@@ -881,19 +501,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "directoryModel": "PDC.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "baha_Torplauncher",
@@ -906,18 +514,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 6
-      },
-      "movingMeshes": 1
+      "robotic": false
     },
     {
       "name": "RAMLauncherTurret",
@@ -930,19 +527,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "thephalanx",
@@ -955,19 +540,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 3
-      },
-      "movingMeshes": 14
+      "robotic": false
     },
     {
       "name": "SEARAMLauncherTurret",
@@ -980,19 +553,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "STIRradar",
@@ -1005,18 +566,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "PEW-BMP2",
@@ -1029,18 +579,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 2,
-        "pitch": 2
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "PEW-Bradley-TOW",
@@ -1057,23 +596,7 @@
       ],
       "lockedSurface": false,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 4
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "PEW-Bradley",
@@ -1086,19 +609,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 4
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "Challenger299Turret",
@@ -1111,19 +622,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "Eland90BTurret",
@@ -1136,19 +635,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 4,
-        "pitch": 2
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "PEW-mk19",
@@ -1161,19 +648,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 3
-      },
-      "movingMeshes": 23
+      "robotic": false
     },
     {
       "name": "KAD_AA_DD_100x2_IJN",
@@ -1186,19 +661,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_AA_DD_100x2_IJN",
@@ -1211,19 +674,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_20FlaK38x4_KM",
@@ -1236,19 +687,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_20FlaK38x4_KM",
@@ -1261,19 +700,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_20Oerlikonx2_USN",
@@ -1286,19 +713,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_20Oerlikonx2_USN",
@@ -1311,19 +726,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_25Type96x3_IJN",
@@ -1336,19 +739,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1,
-        "base": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_25Type96x3_IJN",
@@ -1361,19 +752,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1,
-        "base": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_37Breda_RM",
@@ -1386,18 +765,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_37Breda_RM",
@@ -1410,18 +778,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_37SKC30_KM",
@@ -1434,19 +791,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_37SKC30_KM",
@@ -1459,19 +804,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_40Boforsx2_RN",
@@ -1484,19 +817,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 3,
-        "base": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_40Boforsx2_RN",
@@ -1509,19 +830,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 3,
-        "base": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_40Boforsx4_USN",
@@ -1534,19 +843,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_40Boforsx4_USN",
@@ -1559,19 +856,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_28_USN",
@@ -1584,19 +869,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_50M2HBx2_USN",
@@ -1609,19 +882,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 2,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_50M2HBx2_USN",
@@ -1634,19 +895,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 2,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_66K_SN",
@@ -1659,18 +908,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_66K_SN",
@@ -1683,18 +921,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_DShK1938_SN",
@@ -1707,19 +934,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1,
-        "base": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_DShK1938_SN",
@@ -1732,19 +947,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1,
-        "base": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "KAD_AA_MG_QF2pdrx8_RN",
@@ -1757,19 +960,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "NAS_AA_MG_QF2pdrx8_RN",
@@ -1782,19 +973,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "KAD_AA_SC_105SKC33_KM",
@@ -1807,19 +986,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_AA_SC_105SKC33_KM",
@@ -1832,19 +999,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_AA_SC_3inchMark21_USN",
@@ -1857,18 +1012,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_AA_SC_3inchMark21_USN",
@@ -1881,18 +1025,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_AA_SC_5inchMark13_USN",
@@ -1905,18 +1038,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_AA_SC_90A1938_RM",
@@ -1929,18 +1051,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_AA_SC_90A1938_RM",
@@ -1953,18 +1064,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_BB_356x2_IJN",
@@ -1977,19 +1077,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 3,
-        "base": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "NAS_BB_356x2_IJN",
@@ -2002,19 +1090,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 3,
-        "base": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "KAD_BB_380M1935x4_FNFL",
@@ -2027,19 +1103,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_BB_380M1935x4_FNFL",
@@ -2052,19 +1116,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_BB_380x2_KM",
@@ -2077,19 +1129,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_BB_380x2_KM",
@@ -2102,19 +1142,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_BB_381x3_RM",
@@ -2127,19 +1155,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_BB_381x3_RM",
@@ -2152,19 +1168,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_BB_406x3Mk7_USN",
@@ -2177,19 +1181,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 3,
-        "yaw": 5
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "NAS_BB_406x3Mk7_USN",
@@ -2202,19 +1194,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 3,
-        "yaw": 5
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "KAD_BB_410x2_IJN",
@@ -2227,18 +1207,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 4
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "NAS_BB_410x2_IJN",
@@ -2251,18 +1220,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 4
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "KAD_BB_460x3_IJN",
@@ -2275,18 +1233,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 7,
-        "pitch": 3
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "NAS_BB_460x3_IJN",
@@ -2299,18 +1246,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 7,
-        "pitch": 3
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "KAD_BB_BL14Mk7x4_RN",
@@ -2323,19 +1259,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_BB_BL14Mk7x4_RN",
@@ -2348,19 +1272,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_BB_BL15Mk1x2_RN",
@@ -2373,18 +1285,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 4,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "NAS_BB_BL15Mk1x2_RN",
@@ -2397,18 +1298,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 4,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "KAD_BB_BL16MkIx3_RN",
@@ -2421,19 +1311,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_BB_BL16MkIx3_RN",
@@ -2446,19 +1324,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_BC_283x3_KM",
@@ -2471,19 +1337,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_BC_283x3_KM",
@@ -2496,19 +1350,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_CA_180B-1-P_SN",
@@ -2521,18 +1363,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "NAS_CA_180B-1-P_SN",
@@ -2545,18 +1376,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "KAD_CA_203x2_IJN",
@@ -2569,18 +1389,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 4,
-        "yaw": 4
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "NAS_CA_203x2_IJN",
@@ -2593,18 +1402,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 4,
-        "yaw": 4
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "KAD_CA_203x2_KM",
@@ -2617,19 +1415,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_CA_203x2_KM",
@@ -2642,19 +1428,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_CA_203x3Mk16_USN",
@@ -2667,18 +1441,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 3,
-        "yaw": 4
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "NAS_CA_203x3Mk16_USN",
@@ -2691,18 +1454,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 3,
-        "yaw": 4
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "KAD_CB_12inx3Mk8_USN",
@@ -2715,19 +1467,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 4,
-        "pitch": 6
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "NAS_CB_12inx3Mk8_USN",
@@ -2740,19 +1480,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 4,
-        "pitch": 6
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "KAD_CD_105SKL40_CN",
@@ -2765,19 +1493,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_CD_105SKL40_CN",
@@ -2790,19 +1506,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_CL_140x2_IJN",
@@ -2815,18 +1519,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 3,
-        "pitch": 2
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "NAS_CL_140x2_IJN",
@@ -2839,18 +1532,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 3,
-        "pitch": 2
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "KAD_CL_152x3Mk16_USN",
@@ -2863,19 +1545,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 3,
-        "yaw": 4
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "NAS_CL_152x3Mk16_USN",
@@ -2888,19 +1558,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 3,
-        "yaw": 4
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "NAS_CL_152x3B-38_SN",
@@ -2913,19 +1571,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 3,
-        "yaw": 4
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "KAD_CL_155x3_IJN",
@@ -2938,19 +1584,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 4,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "NAS_CL_155x3_IJN",
@@ -2963,19 +1597,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 4,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "KAD_CL_BL6inMk21x2_ROCN",
@@ -2988,19 +1610,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_CL_BL6inMk21x2_ROCN",
@@ -3013,19 +1623,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_CL_KN152_ROCN",
@@ -3038,18 +1636,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_CL_KN152_ROCN",
@@ -3062,18 +1649,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_DD_127_USN",
@@ -3086,19 +1662,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_DD_127_USN",
@@ -3111,19 +1675,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_DD_127x2_IJN",
@@ -3136,17 +1688,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_DD_127x2_IJN",
@@ -3159,17 +1701,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_DD_127x2_USN",
@@ -3182,19 +1714,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_DD_127x2_USN",
@@ -3207,19 +1727,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_DD_130B-2LM_SN",
@@ -3232,18 +1740,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "NAS_DD_130B-2LM_SN",
@@ -3256,18 +1753,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "KAD_DD_138M1929x2_FNFL",
@@ -3280,19 +1766,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_DD_138M1929x2_FNFL",
@@ -3305,19 +1779,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_DD_QF45_RN",
@@ -3330,19 +1792,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "NAS_DD_QF45_RN",
@@ -3355,19 +1805,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_FD_356FortDrum_USA",
@@ -3380,19 +1818,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "TP_Mk14x5",
@@ -3405,17 +1831,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 4
-      },
-      "movingMeshes": 1
+      "robotic": false
     },
     {
       "name": "KAD_TP_610x4_IJN",
@@ -3428,17 +1844,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 4
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KAD_B187_turrets",
@@ -3451,18 +1857,7 @@
       ],
       "lockedSurface": false,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "59-94",
@@ -3475,18 +1870,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "89Zjq",
@@ -3499,19 +1883,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "directoryModel": "MG89.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "CH-100MM",
@@ -3524,19 +1896,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "directoryModel": "CH100MM.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "HHQ-10Launcher",
@@ -3549,18 +1909,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "H/PJ-38",
@@ -3573,19 +1922,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "HQ-2Launcher",
@@ -3598,18 +1935,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "LD2000",
@@ -3626,22 +1952,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 3,
-        "yaw": 2
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "PGZ-07",
@@ -3662,27 +1973,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "directoryModel": "PGZ07.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 2,
-        "pitch": 3
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "PLZ05",
@@ -3695,18 +1986,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "TorpedoLauncher",
@@ -3719,18 +1999,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 27
-      },
-      "movingMeshes": 27
+      "robotic": false
     },
     {
       "name": "ZBL09",
@@ -3747,22 +2016,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 4,
-        "pitch": 4
-      },
-      "movingMeshes": 11
+      "robotic": false
     },
     {
       "name": "ZTZ15_Turret",
@@ -3775,19 +2029,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "directoryModel": "15LMBT.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "99A2turret",
@@ -3800,19 +2042,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 2,
-        "base": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "CROWS7.62",
@@ -3825,18 +2055,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "FlareCannon",
@@ -3849,18 +2068,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 3,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "VickersMG",
@@ -3873,19 +2081,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "repairCandidate": "RBO-CP",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 3
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "LAD-X",
@@ -3898,17 +2094,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1
-      },
-      "movingMeshes": 0
+      "robotic": false
     },
     {
       "name": "M50",
@@ -3921,19 +2107,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "T3485",
@@ -3946,18 +2120,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "ZIS2",
@@ -3970,18 +2133,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "base": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "2S25turret",
@@ -3994,18 +2146,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "AK176",
@@ -4018,18 +2159,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "D30",
@@ -4042,17 +2172,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "KORD",
@@ -4065,18 +2185,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "base": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "O120",
@@ -4089,18 +2198,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 2
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "Rail176",
@@ -4113,18 +2211,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 5
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "T14turret",
@@ -4141,22 +2228,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 3
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "T62M1",
@@ -4169,19 +2241,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 4,
-        "base": 1
-      },
-      "movingMeshes": 9
+      "robotic": false
     },
     {
       "name": "TU423",
@@ -4194,17 +2254,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "CB90MissileLuncher",
@@ -4217,19 +2267,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "directoryModel": "CB90MissileLuncher.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "CROWS",
@@ -4242,18 +2280,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "CROWS-30MM",
@@ -4266,19 +2293,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "directoryModel": "CROWS(30MM).mu",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 2
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "M2HB",
@@ -4291,18 +2306,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "TOWL2",
@@ -4315,20 +2319,7 @@
       ],
       "lockedSurface": false,
       "missileMount": true,
-      "robotic": false,
-      "directoryModel": "TOWL.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 4
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "GS-1",
@@ -4341,17 +2332,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 3
-      },
-      "movingMeshes": 0
+      "robotic": false
     },
     {
       "name": "kpa127Mod4",
@@ -4364,19 +2345,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "kpa155Mk51",
@@ -4389,19 +2358,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 2,
-        "pitch": 3,
-        "yaw": 2
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "kpa40Mk4",
@@ -4414,19 +2371,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 2
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "kpa57Mk3",
@@ -4439,19 +2384,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 4,
-        "pitch": 4,
-        "yaw": 4
-      },
-      "movingMeshes": 11
+      "robotic": false
     },
     {
       "name": "kpaLynx",
@@ -4464,19 +2397,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 3,
-        "pitch": 1
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "kpaNeolidas",
@@ -4489,19 +2410,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "kpaOTO76",
@@ -4514,19 +2423,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 6,
-        "pitch": 2
-      },
-      "movingMeshes": 9
+      "robotic": false
     },
     {
       "name": "harpGSHTurret",
@@ -4539,18 +2436,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "harpKarl",
@@ -4563,18 +2449,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "harpKompensator",
@@ -4587,18 +2462,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 4
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "harpKV2",
@@ -4611,18 +2475,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "harpLAVADTurret",
@@ -4639,22 +2492,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "harpLAV25",
@@ -4671,22 +2509,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 5
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "harpM1Howitzer",
@@ -4699,18 +2522,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "harpM198Howitzer",
@@ -4723,18 +2535,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 3,
-        "yaw": 2
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "harpAtomAnnie",
@@ -4747,18 +2548,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "harpPaladinTurret",
@@ -4771,18 +2561,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "harpRailgun",
@@ -4795,18 +2574,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "chaparralTurret",
@@ -4819,19 +2587,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1,
-        "base": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "davyCrockettLauncher",
@@ -4844,18 +2600,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "launcherMLRSTurret",
@@ -4868,18 +2613,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "1130",
@@ -4896,22 +2630,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 3,
-        "yaw": 2
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "kpa40Mk5",
@@ -4924,19 +2643,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 2
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "6s76CIWS",
@@ -4949,19 +2656,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "AK630",
@@ -4974,19 +2669,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "ShVAK-E",
@@ -4999,17 +2682,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 3
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "37MMAA",
@@ -5022,18 +2695,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "5cmFlak",
@@ -5046,18 +2708,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 4,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "76MMFlak",
@@ -5074,22 +2725,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 5,
-        "yaw": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "Flak88",
@@ -5102,19 +2738,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1,
-        "base": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "533Quadtubes",
@@ -5127,19 +2751,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 11,
-        "yaw": 1
-      },
-      "movingMeshes": 18
+      "robotic": false
     },
     {
       "name": "533Twintubes",
@@ -5152,19 +2764,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 5,
-        "yaw": 1
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "SLBMLaunchersingle",
@@ -5177,18 +2777,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 13,
-        "pitch": 1
-      },
-      "movingMeshes": 1
+      "robotic": false
     },
     {
       "name": "EuryaleCIWSAA",
@@ -5205,23 +2794,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 4,
-        "yaw": 3
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "LP10missileTurret",
@@ -5234,18 +2807,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 9
-      },
-      "movingMeshes": 9
+      "robotic": false
     },
     {
       "name": "LP10missileTurretS",
@@ -5258,18 +2820,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 6,
-        "pitch": 15
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "LTBM2",
@@ -5282,18 +2833,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 11,
-        "base": 1
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "ZIF101LauncherMK1",
@@ -5306,19 +2846,7 @@
       ],
       "lockedSurface": false,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "ZIF101LauncherMK2",
@@ -5331,19 +2859,7 @@
       ],
       "lockedSurface": false,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 10,
-        "pitch": 3
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "MissileLaunchCannister3",
@@ -5356,18 +2872,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 15,
-        "yaw": 2
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "MissileLaunchCannister6",
@@ -5380,18 +2885,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 15,
-        "yaw": 2
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "MK141GMLS",
@@ -5404,18 +2898,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 25,
-        "pitch": 8
-      },
-      "movingMeshes": 16
+      "robotic": false
     },
     {
       "name": "MK32Launcher",
@@ -5428,18 +2911,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 35
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "MK32Launchersingle",
@@ -5452,18 +2924,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 2,
-        "pitch": 12
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "RGMLauncherTurret",
@@ -5476,19 +2937,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 32,
-        "yaw": 1
-      },
-      "movingMeshes": 55
+      "robotic": false
     },
     {
       "name": "S125Launcher",
@@ -5501,18 +2950,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 5,
-        "yaw": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "SMAMk331TLT",
@@ -5525,19 +2963,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 14
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "UniversalLauncherMK1",
@@ -5550,19 +2976,7 @@
       ],
       "lockedSurface": false,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 6,
-        "yaw": 2
-      },
-      "movingMeshes": 13
+      "robotic": false
     },
     {
       "name": "AAV7turret20",
@@ -5575,18 +2989,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "directoryModel": "AAVturret20.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 4
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "AFvalpha17rev1",
@@ -5599,19 +3002,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 27,
-        "yaw": 9,
-        "pitch": 2
-      },
-      "movingMeshes": 31
+      "robotic": false
     },
     {
       "name": "APC30Cg2A42",
@@ -5624,19 +3015,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 5,
-        "yaw": 3
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "ArtilleryTurret",
@@ -5649,19 +3028,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 13,
-        "pitch": 3
-      },
-      "movingMeshes": 20
+      "robotic": false
     },
     {
       "name": "BMP75mmTurret",
@@ -5674,18 +3041,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 5,
-        "pitch": 1
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "BradleyActive",
@@ -5702,23 +3058,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 5,
-        "yaw": 6
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "PlaceAnywhereCoax",
@@ -5731,18 +3071,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "SMsChallengerHullX",
@@ -5755,17 +3084,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 17
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "CodTankHull",
@@ -5778,17 +3097,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 13
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "SMsCoDTurret",
@@ -5801,19 +3110,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 14,
-        "pitch": 3
-      },
-      "movingMeshes": 18
+      "robotic": false
     },
     {
       "name": "Eland90BTurret",
@@ -5826,19 +3123,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 7,
-        "pitch": 2,
-        "base": 1
-      },
-      "movingMeshes": 15
+      "robotic": false
     },
     {
       "name": "FV510Turret",
@@ -5851,19 +3136,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 9,
-        "pitch": 2,
-        "base": 1
-      },
-      "movingMeshes": 15
+      "robotic": false
     },
     {
       "name": "HVUA30CG",
@@ -5876,18 +3149,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 5,
-        "pitch": 2
-      },
-      "movingMeshes": 10
+      "robotic": false
     },
     {
       "name": "KUB2K12launcher",
@@ -5900,19 +3162,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 10,
-        "base": 1
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "Leopard2A6",
@@ -5925,18 +3175,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 9,
-        "pitch": 1
-      },
-      "movingMeshes": 15
+      "robotic": false
     },
     {
       "name": "M113GunTurret",
@@ -5949,18 +3188,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "M163VADS",
@@ -5973,18 +3201,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 5,
-        "pitch": 2
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "M1SM1Hull",
@@ -5997,17 +3214,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 12
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "M1SM1Turret",
@@ -6020,19 +3227,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 24,
-        "pitch": 1
-      },
-      "movingMeshes": 29
+      "robotic": false
     },
     {
       "name": "M2SM2Hull",
@@ -6045,17 +3240,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 23
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "m577rev16E",
@@ -6068,19 +3253,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 19,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "MissileErektor",
@@ -6093,18 +3266,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 7
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "ShilkaZSU234turret",
@@ -6121,23 +3283,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 13,
-        "pitch": 2
-      },
-      "movingMeshes": 14
+      "robotic": false
     },
     {
       "name": "t80TankHull",
@@ -6150,17 +3296,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 17
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "SMsT80Turret",
@@ -6173,19 +3309,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 8,
-        "pitch": 1
-      },
-      "movingMeshes": 13
+      "robotic": false
     },
     {
       "name": "T90FGturret",
@@ -6198,18 +3322,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 19
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "SMTunguskaAAMT",
@@ -6226,24 +3339,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "directoryModel": "TunguskaAAms.mu",
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 4,
-        "yaw": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "MiniBot16S",
@@ -6256,19 +3352,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 6,
-        "pitch": 3,
-        "yaw": 4
-      },
-      "movingMeshes": 19
+      "robotic": false
     },
     {
       "name": "SecuBot16",
@@ -6281,19 +3365,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 6,
-        "pitch": 3,
-        "yaw": 6
-      },
-      "movingMeshes": 21
+      "robotic": false
     },
     {
       "name": "SecuBot16bad",
@@ -6306,19 +3378,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 6,
-        "pitch": 3,
-        "yaw": 4
-      },
-      "movingMeshes": 16
+      "robotic": false
     },
     {
       "name": "GUSFS",
@@ -6331,18 +3391,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "105DerpGun",
@@ -6355,18 +3404,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "122RocketTurret",
@@ -6379,19 +3417,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 39
+      "robotic": false
     },
     {
       "name": "17thcCannon",
@@ -6404,18 +3430,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 3,
-        "pitch": 1
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "1902FR75",
@@ -6428,18 +3443,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 11,
-        "pitch": 2
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "1904RU76",
@@ -6452,18 +3456,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 3,
-        "base": 9
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "30mmRotaryCannon",
@@ -6476,19 +3469,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "AK100a18",
@@ -6501,19 +3482,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "AK130turret",
@@ -6526,19 +3495,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 2,
-        "pitch": 2
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "AK230",
@@ -6551,19 +3508,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 2,
-        "pitch": 2
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "M577APCMG2",
@@ -6576,18 +3521,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 3
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "M577APCMG1",
@@ -6600,19 +3534,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "ASROC1rocketTurret",
@@ -6625,18 +3547,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "ASROC2rocketTurret",
@@ -6649,18 +3560,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 44
+      "robotic": false
     },
     {
       "name": "BushmasterMK46",
@@ -6673,19 +3573,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 7,
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "APCDual105Turret",
@@ -6698,19 +3586,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "Dual110Turret",
@@ -6723,19 +3599,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1,
-        "yaw": 5
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "EuryaleCIWSAA",
@@ -6752,23 +3616,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 4,
-        "yaw": 3
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "GB4inNavalGun",
@@ -6781,19 +3629,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "GKBDAcMK16X",
@@ -6810,23 +3646,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 7,
-        "yaw": 1
-      },
-      "movingMeshes": 18
+      "robotic": false
     },
     {
       "name": "GOCG75revA",
@@ -6839,19 +3659,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 5
-      },
-      "movingMeshes": 14
+      "robotic": false
     },
     {
       "name": "gunshipTurret",
@@ -6864,18 +3672,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 4
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "GustavnoBase",
@@ -6888,18 +3685,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 3
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "GustavX2",
@@ -6912,19 +3698,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 8
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "HeavyArtyS",
@@ -6937,18 +3711,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "HeavyArtyT",
@@ -6961,19 +3724,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2,
-        "base": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "HeavyFieldGun",
@@ -6986,19 +3737,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 12,
-        "yaw": 1,
-        "pitch": 3
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "IBArty16",
@@ -7011,18 +3750,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "BL14inMarkVII",
@@ -7035,19 +3763,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 4,
-        "yaw": 6
-      },
-      "movingMeshes": 11
+      "robotic": false
     },
     {
       "name": "LAWSbare",
@@ -7060,18 +3776,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 9
+      "robotic": false
     },
     {
       "name": "LAWS",
@@ -7084,19 +3789,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 8,
-        "pitch": 2,
-        "yaw": 1
-      },
-      "movingMeshes": 9
+      "robotic": false
     },
     {
       "name": "LewisTurretSingle",
@@ -7109,18 +3802,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "M2TurretedHMG",
@@ -7133,18 +3815,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 3
-      },
-      "movingMeshes": 7
+      "robotic": false
     },
     {
       "name": "MAC30revB",
@@ -7157,19 +3828,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "MG9142DMiniGunpod",
@@ -7182,18 +3841,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 2,
-        "pitch": 3
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "MK6-16",
@@ -7206,19 +3854,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 3,
-        "yaw": 7
-      },
-      "movingMeshes": 9
+      "robotic": false
     },
     {
       "name": "MortarA",
@@ -7231,18 +3867,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 1
+      "robotic": false
     },
     {
       "name": "JagTigerPAK44",
@@ -7255,18 +3880,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 2
+      "robotic": false
     },
     {
       "name": "Project205MissileLauncher",
@@ -7279,17 +3893,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 16
-      },
-      "movingMeshes": 0
+      "robotic": false
     },
     {
       "name": "QF47120x2",
@@ -7302,18 +3906,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 3
+      "robotic": false
     },
     {
       "name": "QF525NavalTurret",
@@ -7326,19 +3919,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "Quad40Bofors",
@@ -7351,19 +3932,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "4X50CalMK2",
@@ -7376,18 +3945,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "Radial30gatling",
@@ -7400,18 +3958,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 4
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "Railgunturret",
@@ -7424,19 +3971,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 2,
-        "pitch": 1
-      },
-      "movingMeshes": 8
+      "robotic": false
     },
     {
       "name": "RGMLauncherTurret",
@@ -7449,19 +3984,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 32,
-        "yaw": 1
-      },
-      "movingMeshes": 55
+      "robotic": false
     },
     {
       "name": "S125Launcher",
@@ -7474,18 +3997,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 5,
-        "yaw": 1
-      },
-      "movingMeshes": 6
+      "robotic": false
     },
     {
       "name": "Single30TurretAlpha",
@@ -7498,17 +4010,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "yaw": 1
-      },
-      "movingMeshes": 4
+      "robotic": false
     },
     {
       "name": "SSAMCIWS",
@@ -7521,19 +4023,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 4
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "TankChainGun",
@@ -7546,18 +4036,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 4
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "ThemisCIWSAA",
@@ -7574,23 +4053,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ],
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 8,
-        "yaw": 6
-      },
-      "movingMeshes": 21
+      "robotic": false
     },
     {
       "name": "UBoat105revA",
@@ -7603,19 +4066,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "yaw": 1,
-        "pitch": 3
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "UD4MinigunBallTurret",
@@ -7628,17 +4079,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "UDAVrocketTurret",
@@ -7651,18 +4092,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 1,
-        "yaw": 1
-      },
-      "movingMeshes": 12
+      "robotic": false
     },
     {
       "name": "V2LauncherTurret",
@@ -7675,19 +4105,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 23,
-        "yaw": 1
-      },
-      "movingMeshes": 23
+      "robotic": false
     },
     {
       "name": "V2LauncherFixed",
@@ -7700,18 +4118,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 9
-      },
-      "movingMeshes": 13
+      "robotic": false
     },
     {
       "name": "VLauncherType3NoBase",
@@ -7724,18 +4131,7 @@
       ],
       "lockedSurface": true,
       "missileMount": true,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "pitch": 17,
-        "yaw": 1
-      },
-      "movingMeshes": 19
+      "robotic": false
     },
     {
       "name": "X32ABLSM",
@@ -7748,18 +4144,7 @@
       ],
       "lockedSurface": true,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 4,
-        "yaw": 1
-      },
-      "movingMeshes": 5
+      "robotic": false
     },
     {
       "name": "GeneralDynamicsXM301",
@@ -7772,18 +4157,7 @@
       ],
       "lockedSurface": false,
       "missileMount": false,
-      "robotic": false,
-      "resolved": [
-        [
-          true,
-          true
-        ]
-      ],
-      "colliders": {
-        "base": 1,
-        "pitch": 2
-      },
-      "movingMeshes": 11
+      "robotic": false
     }
   ]
 }

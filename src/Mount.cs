@@ -13,7 +13,7 @@ namespace TurretAttachments
         private readonly List<Part> remove = new List<Part>();
         private Frame commanded, lastEditorPose, lastAxis;
         private bool preview;
-        private bool initialized, holding, driving, trim;
+        private bool initialized, holding, driving, trim, tracking;
         internal string Status { get; private set; } = "";
         private Part Base => Host.part;
         private Transform Axis => Data.Axis < Host.Axes.Count ? Host.Axes[Data.Axis].Resolve(Data.Effective) : null;
@@ -95,8 +95,10 @@ namespace TurretAttachments
             if (HighLogic.LoadedSceneIsEditor) { EditorSync(true); return; }
             // Re-anchor at the current pose. A live change must not impulse the load.
             if (!initialized) commanded = Frame.Org(Child).In(Frame.Org(Base));
-            Data.Offset = commanded.In(JointFrame());
+            lastAxis = JointFrame();
+            Data.Offset = commanded.In(lastAxis);
             Data.Bound = true;
+            tracking = driving && Axis;
             holding = initialized && (boundary.Count > 0 || Child.physicalSignificance == Part.PhysicalSignificance.NONE);
             MarkDirty();
         }
@@ -107,10 +109,13 @@ namespace TurretAttachments
             trim = true;
         }
 
+        internal void Suspend() => tracking = driving = false;
+
         internal void Advance()
         {
             // Preserve the last command across joint rebuilds, but never use a
             // previously initialized, disconnected mount as a camera reference.
+            bool continuous = driving && tracking;
             driving = false;
             if (!Base || !Child || Child.parent != Base || Child.vessel != Base.vessel ||
                 Child.State == PartStates.DEAD || Child.packed || Base.packed) return;
@@ -136,7 +141,19 @@ namespace TurretAttachments
             }
             initialized = true;
             holding = true;
-            var next = Axis ? commanded.Step(JointFrame().At(Data.Offset), Time.fixedDeltaTime) : commanded;
+            var next = commanded;
+            tracking = false;
+            if (Axis)
+            {
+                var axis = JointFrame();
+                var target = axis.At(Data.Offset);
+                // A steady traverse has already been rate-limited by BDA. Rate
+                // limiting the child again makes long arms cut inside the arc.
+                // Check the pivot itself so all mounts see the same discontinuity.
+                tracking = continuous && !axis.JumpedFrom(lastAxis);
+                next = tracking ? target : commanded.Step(target, Time.fixedDeltaTime, out tracking);
+                lastAxis = axis;
+            }
             boundary.Apply(next);
             driving = true;
             var old = Frame.Org(Child);
