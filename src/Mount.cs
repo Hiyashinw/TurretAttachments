@@ -65,7 +65,7 @@ namespace TurretAttachments
                 Data.Offset = local.In(lastAxis);
                 lastEditorPose = local;
                 Data.Bound = preview = true;
-                Status = Data.Effective != Follow.Fixed && !Axis ? "缺少对应转轴" : "";
+                Status = Data.Effective != Follow.Fixed && !Axis ? Loc.Get(Loc.StatusMissingAxis) : "";
                 return;
             }
             if (!Axis) return;
@@ -116,7 +116,7 @@ namespace TurretAttachments
                 Child.State == PartStates.DEAD || Child.packed || Base.packed) return;
             if (!Axis && !holding)
             {
-                Status = Data.Effective == Follow.Fixed ? "" : "缺少对应转轴";
+                Status = Data.Effective == Follow.Fixed ? "" : Loc.Get(Loc.StatusMissingAxis);
                 return;
             }
             var parentFrame = Frame.Org(Base);
@@ -131,7 +131,7 @@ namespace TurretAttachments
             }
             if (!boundary.Ready(Base, Child, commanded))
             {
-                Status = "等待独立的原版连接";
+                Status = Loc.Get(Loc.StatusWaitingJoint);
                 return;
             }
             initialized = true;
@@ -164,7 +164,7 @@ namespace TurretAttachments
                 Child.orgPos = desired.P;
                 Child.orgRot = desired.R;
             }
-            Status = Data.Effective != Follow.Fixed && !Axis ? "缺少对应转轴" : "";
+            Status = Data.Effective != Follow.Fixed && !Axis ? Loc.Get(Loc.StatusMissingAxis) : "";
         }
 
         private static bool Below(Part p, Part ancestor)

@@ -13,7 +13,7 @@ namespace TurretAttachments
         private int nextCheck;
         private static readonly List<TurretAttachmentHost> Active = new List<TurretAttachmentHost>();
 
-        [KSPEvent(guiActive = true, guiActiveEditor = true, guiName = "炮塔挂载设置")]
+        [KSPEvent(guiActive = true, guiActiveEditor = true, guiName = Loc.Title)]
         public void Configure()
         {
             if (!ready) return;
@@ -71,6 +71,8 @@ namespace TurretAttachments
         {
             base.OnStart(state);
             if (!HighLogic.LoadedSceneIsEditor && !HighLogic.LoadedSceneIsFlight) return;
+            var ev = Events[nameof(Configure)];
+            if (ev != null && !Loc.HasTag(Loc.Title)) ev.guiName = Loc.Get(Loc.Title);
             if (Turret.Robotic(part)) return;
             Surface.AllowParent(part);
             Axes = Turret.Find(part);

@@ -1,82 +1,88 @@
-# 炮塔挂载 · TurretAttachments 0.1.2
+# TurretAttachments 0.1.2
 
-适用于 KSP 1.12.5。本版修复倒装挂件在跑道发射时反向转动的问题。KSP 有时把平行的主轴和次轴传给挂载关节，插件现在按 Unity 的规则生成垂直轴。座舱跟拍改用相对鼠标移动。保留 0.1.1 的甲板连接保护，兼容旧版 TA_MOUNT 数据，无需拆装挂件。
+**English** | [简体中文](README.zh-CN.md)
 
-## 使用
+For **Kerbal Space Program 1.12.5**. Version 0.1.2 fixes inverted rotation on upside-down mounted attachments at runway launch (when KSP passes collinear primary and secondary axes to a mount joint, axes are now orthogonalized following Unity's rule), switches follow/IVA manual aiming to relative mouse input, adds built-in **English (`en-us`) and Simplified Chinese (`zh-cn`)** localization following KSP's language setting, and preserves v0.1.1 physical mount protection and existing `TA_MOUNT` craft data.
 
-1. 退出游戏，先备份载具和旧插件。把安装包里 `GameData/TurretAttachments` 放进游戏的 `GameData`。升级时只替换 `TurretAttachments/Plugins/TurretAttachments.dll`，旧版备份放在游戏目录之外。
-2. 在机库里先放炮塔，再把座椅、驾驶舱、油箱、垂发或装饰件直接贴到炮塔上。原本只能节点连接的组件拖到炮塔碰撞体上时，会临时允许表面连接。优先使用已有的贴装点，没有时取空闲底节点或低处的节点。贴装方向不合适可用原版旋转、偏移工具调整。
-3. 在这个组件下面继续装零件即可。KSP 的父子关系决定哪些零件一起转。只把组件从船体偏移到外观上挨着炮塔，仍然属于船体。原版禁止贴装的 NoAttach 表面、没有碰撞体的纯视觉细节不能直接点中，可先贴到附近能选中的炮塔表面并偏移。
-4. 右键**炮塔本体**，点 **炮塔挂载设置**。一行控制一个直接挂件及其子树。指向该行可高亮挂件。机库可以勾选同步对称挂件。多组转轴的炮塔可以点击「转轴组」手动换组。右键窗口外或按 Esc 关闭。
-5. 机库调节 BDA 待机角时可预览跟随。飞行中也可以切换模式，切换时沿用当前安装姿态。选择固定后停在当前相对于炮塔底座的姿态。保存时将各个挂件的模式与轴上偏移写入炮塔的 TA_MOUNT 节点。
+## Usage
 
-| 模式 | 行为 |
+1. Exit KSP and back up your craft files and any older plugin version. Copy `GameData/TurretAttachments` from the release zip (including `Plugins/TurretAttachments.dll`, `Localization/en-us.cfg`, `Localization/zh-cn.cfg`, and `LICENSE`) into your game's `GameData` folder.
+2. In the VAB/SPH, place a turret first, then attach seats, cockpits, fuel tanks, VLS pods, sub-turrets, or decorations directly onto it. Stack-only parts dragged onto a turret collider temporarily allow surface attachment, preferring an existing attach node or picking an open bottom/low node. Use stock rotate and offset gizmos to fine-tune placement.
+3. Attach downstream parts under that mounted child. KSP's parent-child hierarchy decides which parts move together; merely offsetting a hull-attached part visually next to a turret keeps it attached to the hull. Stock `NoAttach` surfaces and purely visual meshes without colliders cannot be picked directly — attach nearby on a selectable surface and offset into place.
+4. Right-click the **turret part** and select **Turret Attachments** (**炮塔挂载设置** in Chinese). Each row controls one direct child mount and its subtree. Hover a row to highlight the part. Toggle **Sync symmetry** in the editor, click **Group N** on multi-axis turrets to change axis groups, and right-click outside or press `Esc` to close.
+5. Adjust BDA rest angles in the editor to preview follow motion. Modes can also be changed live in flight while keeping the current pose; switching to **Fixed** holds the current pose relative to the turret base. Craft save writes each mount's mode and offset into the turret's `TA_MOUNT` node.
+
+| Mode | Behavior |
 | --- | --- |
-| 自动 | 默认。优先按贴中的碰撞体及其转轴层级判断。只有一整块固定碰撞体时参考附近网格，复杂模型可手选。 |
-| 仅水平 | 跟随水平轴，炮管俯仰时保持不动。 |
-| 水平＋俯仰 | 跟随俯仰轴的实际层级，包含父级水平转动。缺少俯仰轴时使用水平轴。 |
-| 固定 | 跟随炮塔的固定底座。上一级安装座自身运动仍会传递过来。 |
+| **Auto** | Default. Infers the moving axis from the hit collider and transform hierarchy, falling back to nearby meshes on single-collider parts. Complex models can be set manually. |
+| **Yaw Only** | Follows horizontal traverse only; unaffected by barrel pitch. |
+| **Yaw + Pitch** | Follows the actual pitch hierarchy including parent yaw. Falls back to yaw if no pitch transform exists. |
+| **Fixed** | Follows the turret's fixed base. Motion from any parent mechanism above the hull still propagates. |
 
-### 视角与准星
+### Camera & Manual Aiming
 
-- 外视角在控制点位于活动子树时自动跟拍。可在驾驶舱上选择原版「从这里控制」，也可用原版相机聚焦零件。另一个驾驶舱仍在控制整船时，点挂件行的 **跟拍** 可单独看这棵子树。取消跟拍恢复自动选择，**暂停外视角跟拍** 可临时回到原版镜头。
-- IVA 沿用原版切换、座位和自由观察。只有带内部空间和乘员座位的驾驶舱才有原版 IVA。外置座椅不额外生成座舱。插件不抢控制权。
-- 在挂件跟拍或 IVA 中选择手动武器，第一次移动鼠标时会进入相对瞄准。系统指针临时锁在窗口中央，准星按鼠标移动量更新，不受原先桌面指针位置限制。镜头运动只改变投影，停手保持世界瞄准方向。准星在边缘时反向移动即可收回。多门武器每帧共用同一个方向。
-- **按住 Alt 操作界面**。右键环视时暂停瞄准输入。**Alt＋鼠标中键** 把准星移回当前指针。取消选武器、隐藏界面、退出跟拍、切到地图、暂停或切出游戏都会释放插件取得的鼠标锁。导弹塔缺少 BDA 自带准星时补画青色标记。BDA 弹道预测、自动瞄准和联动瞄准沿用原有处理。
-- 补偿只在当前载具的挂载视角中工作。暂时离开手动瞄准、分辨率变化、切换驾驶舱或切换载具后会重新建立基准。使用世界方向意味着载具平移时仍有近距离视差，并不提供目标追踪。
+- External camera automatically follows when the active control point sits on a moving subtree (via stock **Control From Here** or camera focus). When another cockpit controls the vessel, click **Follow** on a mount row to track that subtree; click **Unpin** to restore auto selection, or **Pause auto-follow** to temporarily return to the stock camera.
+- Stock IVA switching, seating, and freelook remain unchanged. Only cockpits with an internal model and crew seat have stock IVA; external command seats do not generate an IVA. The plugin does not steal vessel control.
+- Moving the mouse with a manual weapon selected in mounted follow view or IVA enters relative aiming. The OS cursor is temporarily locked to center and the reticle tracks relative mouse deltas regardless of prior desktop cursor position. Camera movement only changes projection while holding world aim direction. Multiple weapons share one direction per frame.
+- Hold **Alt** to interact with UI. Right-drag freelook pauses aiming input. **Alt + Middle-Click** recenters the reticle to the cursor. The plugin releases its cursor lock when deselecting the weapon, hiding UI, exiting follow view, switching to map, pausing, or losing window focus. Missile turrets missing BDA's native reticle get a cyan fallback marker. Stock BDA ballistic prediction, auto-aim, and linked aiming remain unchanged.
+- Compensation only runs in the active vessel's mounted view and resets after leaving manual aiming, resizing the window, or switching cockpits/vessels. World-direction aiming still exhibits near-range parallax when the vessel translates and does not provide target tracking.
 
-## 兼容范围
+## Dependencies & Compatibility
 
-- DLL 直接引用仅包含 KSP、Unity 和 .NET。用反射寻找 BDArmory 的 ModuleTurret 及其派生类，不要求 RBO、ModuleManager 或另装一份 Harmony。没有对应炮塔时不注册手动瞄准补丁。
-- **连接保护和完整视角功能使用已经加载的 0Harmony**。两组补丁独立安装。缺少 Harmony 时仍能驱动已有的有效连接，但无法阻止甲板恢复物理状态时的错误重连，自动外视角旋转与准星补偿也会停用，原版 IVA 没有防反馈保证。日志中的 `[TurretAttachments] Manual camera ray / cursor hooks: 3` 表示手动瞄准的三个调用点均已注册。
-- KSP 的 Part.PromoteToPhysicalPart 会收集物理子孙并重建关节。启用连接保护后，只在这次重建的临时清单中跳过已有有效炮塔关节的挂件分支。炮塔本身及同级其他零件照常处理，原始零件树不变。日志中的 `Physical mount protection enabled` 表示补丁注册成功，`Preserved mounted joints during part promotion` 在首次保留挂件时出现。无法驱动的挂件会暂停跟拍。
-- 保留原有连接与断裂阈值。只调整通往挂件的原版 PartJoint，普通下游零件由原来的关节传递运动。无独立刚体的装饰件由根变换和其下第一层物理连接跟随。更新整棵子树的 orgPos 和 orgRot 供存档、打包和 IVA 使用。
-- 通过 IJointLockState 告知原版自动支撑和 KJR 活动边界。避免用手动支撑杆或强制加固跨接活动挂件和船体。极重载荷、很长的支臂和很快的炮塔可能出现跟随滞后或断裂。大型零件也要留出旋转空间。
-- 不修改 RBO-Servo 的弹簧、求解器、伺服支撑关节或 Harmony 补丁。原版机械臂、伺服器、铰链、使用这些机构的 ModuleCustomTurret、支撑杆、发射夹，以及由 MissileTurret 直接接管的 MissileLauncher 不作为普通活动挂件接管。可以让 RBO-Servo 管炮塔下方的底座，本插件处理炮塔上方的普通挂件。
-- 自动识别取决于模型层级。没有独立俯仰节点、运动网格与大碰撞体位置不一致等情况可能需要手选。状态显示「等待独立的原版连接」时该子树暂不驱动，以免误改其他机构。
+- **Required:** Kerbal Space Program **1.12.5**.
+- **Direct assembly references:** KSP, Unity, and .NET Framework 4.8 only. BDArmory `ModuleTurret` (and subclasses) is discovered via reflection — no hard link to BDArmory, RBO-Servo, ModuleManager, or Harmony. Without matching turrets, manual-aim hooks are not registered.
+- **Recommended soft dependency — `0Harmony` (Harmony 2):** Both hook groups install independently. Without `0Harmony`, existing valid joints can still be driven, but deck promotion protection, automatic external camera rotation, and manual aim ray/cursor compensation are disabled, and stock IVA has no anti-feedback guarantee.
+  - `[TurretAttachments] Manual camera ray / cursor hooks: 3` confirms all three manual-aim sites are registered.
+  - `Physical mount protection enabled` confirms the promotion guard is registered; `Preserved mounted joints during part promotion` logs the first preserved rebuild.
+- **Physical mount protection:** `Part.PromoteToPhysicalPart` gathers physical descendants and rebuilds joints. The guard only skips branches with already-live turret mount joints in that temporary rebuild list; the turret itself, sibling parts, and the part tree stay unchanged. Un-drivable mounts suspend follow camera.
+- **Joints & mod coexistence:** Preserves stock joints and break force/torque thresholds, moves only the stock `PartJoint` leading to the mount, updates `orgPos`/`orgRot` across the subtree (for save, pack, and IVA), and implements `IJointLockState` so stock auto-strut and KJR respect the active boundary. Avoid bridging moving mounts to the hull with manual struts or forced reinforcement. Heavy loads, long lever arms, or very fast turrets may lag or break.
+- **RBO-Servo & excluded parts:** Leaves RBO-Servo springs, solvers, support joints, and Harmony patches untouched. Stock robotics, servos, hinges, `ModuleCustomTurret` using them, struts, launch clamps, and `MissileLauncher` managed directly by `MissileTurret` are excluded as normal driven mounts. RBO-Servo can drive the base below a turret while TurretAttachments handles ordinary attachments above it.
+- **Localization:** Uses KSP's native `Localization/en-us.cfg` and `Localization/zh-cn.cfg` (follows game language, falling back to English for other locales, with built-in safe fallbacks if the cfg files are missing).
 
-## 已验证的飞行场景
+## Verified Flight Scenarios
 
 ### 0.1.2
 
-使用 KSP 1.12.5 原版 Kerbin 隔离副本。BDA 通过 ModuleTurret.AimInDirection 控制炮塔。鼠标位移由测试脚本提供，未操作玩家的鼠标。
+Isolated stock Kerbin copy of KSP 1.12.5, driving turrets via `ModuleTurret.AimInDirection` with scripted mouse deltas (no real player mouse input):
 
-- 从跑道发射 T-90A，保留倒装 H70 的真实表面节点。旧版在炮塔上仰 20° 时，两只挂件与预期朝向相差约 40°。新版在两只 H70 和同塔雷达上做了 5 组水平、俯仰、组合和回正测试，15 项通过。早期重复发射期间出现过整车弹跳和炮塔脱离，最终这轮保留了包含额外测试投放器在内的 15 个零件。测试未提高关节断裂阈值。
-- 在带乘员的 Mk1 座舱上验证外视角和 IVA。把输入位置固定在屏幕右边缘，连续输入 12 次 4 像素位移，两种视角下准星均累计响应约 48 像素。镜头转动约 15° 时，489 次外视角和 495 次 IVA 停手采样都保持瞄准方向。另用 BDA 的武器选择、手动瞄准与原生准星绘制确认相对输入、停止和取消选择释放。
+- Launched T-90A on the runway keeping real surface nodes on inverted H70 pods. Old behavior erred by ~40° at +20° barrel pitch. The new build passed 15/15 checks across 5 yaw, pitch, combined, and return sequences on both H70 pods and the turret radar. Earlier repeated launches showed whole-vehicle bouncing and turret detachment; the final run retained all 15 parts (including the test launcher) with unmodified break thresholds.
+- Verified external follow view and IVA on a crewed Mk1 cockpit. With input pinned to the right edge of the screen, 12 × 4 px deltas moved the reticle ~48 px cumulatively in both views. During a ~15° camera turn, 489 external and 495 IVA idle samples held aim direction. Weapon selection, manual aim, and native reticle release were also verified against BDA.
 
 ### 0.1.1
 
-在 KSP 1.12.5 独立副本的原版 Kerbin 海面上，用 BDA 的 ModuleTurret.AimInDirection 控制一艘 118 件舰船的两座三联装 381 毫米主炮塔。四门双联装 37 毫米高炮使用载具保存的自动识别结果，跟随水平转轴。保留 KSPPerformanceMod 的装饰件优化、KJR 和 RBO-Servo。
+Isolated stock Kerbin ocean copy of KSP 1.12.5, controlling two triple 381 mm main turrets on a 118-part ship with four twin 37 mm AA mounts (keeping KSPPerformanceMod decoration optimization, KJR, and RBO-Servo):
 
-- 依次转到 40°、−35°、90° 和 0°。旧版四门高炮共 16 个停稳检查均未通过，0.1.1 全部通过。整个运动期间 11,764 次挂件采样均保持连接，相对初始安装位置的最大偏差约 2.04 毫米。
-- 另一轮将四门高炮分别设为固定、水平加俯仰、仅水平和自动。两次换向及回正共 12 项检查全部通过，其中一门高炮还独立保持了 25° 水平瞄准角。确认这两座炮塔以外的同级零件仍在重建清单中。
-- 测试由脚本驱动，不包含手动鼠标或 IVA 操作。副本未加载 RSS，性能模组的 Hover、Waves、Center 功能未开启。测量结束退出时有一次 BDArmory 爆炸特效空引用，以及 FAR 的退出保存提示，均在完成测量之后。
+- Swept through 40°, −35°, 90°, and 0°. All 16 settle checks passed (old build failed all 16). All 11,764 mount samples stayed attached with ~2.04 mm max position drift.
+- Switched the four AA mounts to Fixed, Yaw+Pitch, Yaw Only, and Auto: 12/12 checks passed across two reversals and return, while one mount also kept a 25° independent yaw aim angle. Non-turret sibling parts remained in the rebuild list.
+- Scripted test without manual mouse/IVA, non-RSS, with KSPPerformanceMod Hover/Waves/Center disabled. Post-measurement shutdown saw one BDA explosion FX nullref and FAR's exit-save prompt.
 
-## 静态验证与复现
+## Static Verification & Building
 
-使用本机 KSP 1.12.5、BDArmory 1.13.1、0Harmony 2.2.1、RBO-Servo 0.2.0 和 KJR 3.7.2 的文件进行编译及元数据核对。静态检查仅解析程序集和缓存，不执行游戏或所编译的插件。测试计数包括字段及调用点等细项，不能解释为飞行场景数。
+Compiled and checked against local KSP 1.12.5, BDArmory 1.13.1, 0Harmony 2.2.1, RBO-Servo 0.2.0, and KJR 3.7.2 metadata/IL without executing KSP or the plugin:
 
-- 源码包的 `artifacts/static.json` 记录 DLL 哈希、直接引用与逐项检查。包含两种手动射线、准星替换点、鼠标静止分支、关节写入与恢复、打包和分离保护、存档字段、原版内部视角路径等。
-- `artifacts/inventory.json` 记录本机 ModuleManager 缓存和模型层级。310 份配置有 305 个不同的零件名，19 份含多组转轴，257 份原本不允许表面贴装。330 组中 329 组找到两个节点。包含当前 RBO-CP 提供的 VickersMG 修复模型。另一个条目是缺模型的重复 bahaCIMS，当前 RBO-CP 去重规则保留 CIMS 子目录中能解析的版本。缓存计数不代表游戏里实际加载或实测成功的数量。
+- `artifacts/static.json` records the DLL hash, direct references, and per-item static checks (including localization tag parity and no hardcoded Chinese UI strings outside `Loc.cs`).
+- `artifacts/inventory.json` records the local ModuleManager cache and model hierarchy: 310 configs (305 unique part names, 19 multi-axis, 257 originally disallowing surface attach; 329/330 axis groups resolved both transforms, including the RBO-CP VickersMG repair model; the remaining entry is the duplicate missing-model `bahaCIMS`).
 
-从项目目录使用 PowerShell 7 和 .NET SDK、.NET Framework 4.8 targeting pack 构建。只编译打包时不需要第三方 Mod 的 DLL。加上静态检查时需要本机参考环境、Python 3 和 Mono.Cecil。可用 -Cecil 指向本地 Mono.Cecil.dll，用 -MuDirectory 指向包含 mu.py 的 io_object_mu 目录以额外扫描模型。
+Requires PowerShell 7, .NET SDK, and the .NET Framework 4.8 targeting pack. Building alone needs no third-party mod DLLs. `-StaticChecks` additionally needs Python 3, `Mono.Cecil.dll` (`-Cecil`), and optionally `-MuDirectory` pointing to `io_object_mu` for `.mu` scanning:
 
 ```powershell
-.\build.ps1 -KspRoot 'D:\SteamLibrary\steamapps\common\Kerbal Space Program' -Package
-.\build.ps1 -StaticChecks -Package -MuDirectory '本地 io_object_mu 的目录'
+.\build.ps1 -KspRoot '<path-to-KSP>' -Package
+.\build.ps1 -StaticChecks -Package -MuDirectory '<path-to-io_object_mu>'
 ```
 
-脚本只在项目内生成 GameData、artifacts 和 dist，不含自动安装或启动命令。安装包只包含 README 和插件，源码包另附构建与静态检查脚本。
+Outputs stay under `GameData/`, `artifacts/`, and `dist/` with no automatic install or game launch.
 
-## 仍待验证
+## Still Pending Testing
 
-1. 在测试副本放置独立的水平平台、转动炮管和固定底座挂件，给其中一个再接两级组件。检查自动识别、待机角、偏移、对称、撤销及存取载具。
-2. 让座椅、有人驾驶舱、无刚体装饰件加油箱、垂发分别转过正负角，观察变形、断裂、发射分离和载具切换。另测原版伺服器下装炮塔，与 RBO-Servo 共存时比较底座驱动。
-3. 在完整环境用真实鼠标检查不同灵敏度、自由与锁定外视角、Alt 操作、环视、地图切换、时间加速后恢复及非零角度快速存取。
-4. 检查退出场景后无相机偏置和输入锁，在完整 RSS 环境中复验。
+1. Independent yaw platform, pitching barrel, and fixed base mounts with two-level downstream assemblies (auto-detect, rest angles, offset, symmetry, undo, save/load).
+2. Positive/negative sweeps on seats, crewed cockpits, massless decorative tanks, and VLS pods (deformation, breakage, launch separation, vessel switching), plus stock servo beneath a turret compared with RBO-Servo coexistence.
+3. Real-mouse testing across sensitivities, free/locked external cameras, Alt UI interaction, freelook, map toggle, timewarp recovery, and non-zero-angle quicksave/load.
+4. Confirm zero camera bias and zero leftover input locks on scene exit, and re-verify in a full RSS environment.
 
-卸载时退出游戏，移出 GameData/TurretAttachments。建议保留使用插件前的载具和存档副本。移除插件后不会继续驱动挂件，原版无表面连接的零件也可能需要重新装配。
+## Uninstalling
 
-## 许可证
+Exit KSP and remove `GameData/TurretAttachments`. Keep backups of pre-mod crafts and saves; parts lacking native surface-attach rules may need to be reassembled after removal.
 
-本项目基于 MIT 许可证开源，详见 [LICENSE](LICENSE)。Copyright (c) 2026 Hiyashinw。
+## License
+
+Licensed under the [MIT License](LICENSE) (`GameData/TurretAttachments/LICENSE` in the player zip). Copyright (c) 2026 Hiyashinw.

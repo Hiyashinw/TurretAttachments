@@ -8,8 +8,8 @@ namespace TurretAttachments
     {
         private const string LockId = "TurretAttachments.MountPanel";
         internal static TurretAttachmentHost Owner { get; private set; }
-        private static readonly string[] Names = { "自动", "仅水平", "水平＋俯仰", "固定" };
-        private static Rect window = new Rect(70, 115, 510, 400);
+        private static readonly string[] ModeKeys = { Loc.ModeAuto, Loc.ModeYaw, Loc.ModeFull, Loc.ModeFixed };
+        private static Rect window = new Rect(70, 115, 580, 400);
         private static Vector2 scroll;
         private static Part highlighted;
         private static bool locked, symmetry;
@@ -56,8 +56,8 @@ namespace TurretAttachments
                 if (!ReferenceEquals(Owner, null) || locked) Close();
                 return;
             }
-            window.width = Mathf.Min(516, Screen.width - 10);
-            window.height = Mathf.Min(Screen.height - 12, Mathf.Clamp(181 + 84 * Owner.Children.Count, 282, 514));
+            window.width = Mathf.Min(580, Screen.width - 10);
+            window.height = Mathf.Min(Screen.height - 12, Mathf.Clamp(189 + 84 * Owner.Children.Count, 290, 524));
             window.x = Mathf.Clamp(window.x, 0, Screen.width - window.width);
             window.y = Mathf.Clamp(window.y, 0, Screen.height - window.height);
             var e = Event.current;
@@ -88,7 +88,7 @@ namespace TurretAttachments
                     active.normal.textColor = new Color(0.45f, 1f, 0.66f);
                     active.normal.background = GUI.skin.button.onNormal.background ?? GUI.skin.button.normal.background;
                 }
-                window = GUI.Window(0x54614131, window, Contents, "炮塔挂载设置");
+                window = GUI.Window(0x54614131, window, Contents, Loc.Get(Loc.Title));
                 if (Owner && HighLogic.LoadedSceneIsFlight) BdaRect.Show(window);
             }
             finally { GUI.skin = skin; }
@@ -98,19 +98,18 @@ namespace TurretAttachments
         {
             float w = window.width, h = window.height;
             bool flight = HighLogic.LoadedSceneIsFlight;
-            if (GUI.Button(new Rect(w - 60, 5, 52, 24), "关闭")) { Close(); return; }
-            GUI.Label(new Rect(16, 31, w - 188, 26), Owner.part.partInfo.title, title);
-            if (!flight) symmetry = GUI.Toggle(new Rect(w - 160, 32, 149, 24), symmetry, "同步对称挂件");
-            else if (GUI.Button(new Rect(w - 158, 31, 144, 26), TurretView.Suspended ? "启用自动跟拍" : "暂停外视角跟拍"))
+            if (GUI.Button(new Rect(w - 68, 5, 60, 24), Loc.Get(Loc.Close))) { Close(); return; }
+            GUI.Label(new Rect(16, 31, w - 206, 26), Owner.part.partInfo.title, title);
+            if (!flight) symmetry = GUI.Toggle(new Rect(w - 178, 32, 166, 24), symmetry, Loc.Get(Loc.SyncSymmetry));
+            else if (GUI.Button(new Rect(w - 178, 31, 166, 26), Loc.Get(TurretView.Suspended ? Loc.EnableFollow : Loc.PauseFollow)))
                 TurretView.ToggleAutomatic();
-            GUI.Label(new Rect(16, 57, w - 30, 26), "每行控制一个直接挂件及其子树。悬停可高亮挂件。", note);
-            Rect viewport = new Rect(12, 87, w - 24, h - 149);
+            GUI.Label(new Rect(16, 56, w - 32, 34), Loc.Get(Loc.Subtitle), note);
+            Rect viewport = new Rect(12, 93, w - 24, h - 157);
             float content = viewport.width - 21;
             Part hover = null;
             scroll = GUI.BeginScrollView(viewport, scroll, new Rect(0, 0, content, Mathf.Max(viewport.height, 84 * Owner.Children.Count)));
             if (Owner.Children.Count == 0)
-                GUI.Label(new Rect(9, 9, content - 18, 84), flight ? "没有可调节的直接挂件。" :
-                    "把组件贴在炮塔本体上，再把其他零件接到它下面。原版伺服器与发射架已接管的导弹不会出现在这里。", note);
+                GUI.Label(new Rect(9, 9, content - 18, 92), Loc.Get(flight ? Loc.EmptyFlight : Loc.EmptyEditor), note);
             for (int i = 0; i < Owner.Children.Count; ++i)
             {
                 var m = Owner.Children[i];
@@ -125,14 +124,14 @@ namespace TurretAttachments
                 if (flight && AimBridge.Ready && m.IsMoving)
                 {
                     bool pinned = TurretView.Pinned == m.Child;
-                    right -= 76;
-                    if (GUI.Button(new Rect(right, top + 6, 74, 27), pinned ? "取消跟拍" : "跟拍"))
+                    right -= 80;
+                    if (GUI.Button(new Rect(right, top + 6, 78, 27), Loc.Get(pinned ? Loc.Unfollow : Loc.Follow)))
                         TurretView.Pin(pinned ? null : m.Child);
                 }
                 if (multiple)
                 {
-                    right -= 85;
-                    if (GUI.Button(new Rect(right, top + 6, 82, 27), "转轴组 " + (d.Axis + 1)))
+                    right -= 95;
+                    if (GUI.Button(new Rect(right, top + 6, 92, 27), Loc.Format(Loc.AxisGroup, d.Axis + 1)))
                         Owner.Changed(m, d.Effective, (d.Axis + 1) % Owner.Axes.Count, symmetry);
                 }
                 string label = (i + 1) + "   " + (m.Child.partInfo?.title ?? m.Child.name);
@@ -142,18 +141,18 @@ namespace TurretAttachments
                 for (int j = 0; j < 4; j++)
                 {
                     bool chosen = (int)d.Mode == j;
-                    string text = j == 0 ? "自动 · " + (d.Detected == Follow.Full ? "双轴" : Names[(int)d.Detected]) : Names[j];
+                    string text = j == 0
+                        ? Loc.Format(Loc.ModeAutoFormat, Loc.Get(d.Detected == Follow.Full ? Loc.ModeFullShort : ModeKeys[(int)d.Detected]))
+                        : Loc.Get(ModeKeys[j]);
                     if (GUI.Button(new Rect(8 + j * width, top + 39, width - 3, 32), text, chosen ? active : GUI.skin.button) && !chosen)
                         Owner.Changed(m, (Follow)j, d.Axis, symmetry);
                 }
             }
             GUI.EndScrollView();
             if (Event.current.type == EventType.Repaint) Highlight(Hovered ? hover : null);
-            string hint = !flight ? "贴转台通常仅跟水平，贴炮管随俯仰，贴底座保持固定。右键窗口外关闭。" :
-                !AimBridge.Ready ? "未接通 BDA 手动瞄准补偿，外视角自动旋转已停用。" :
-                "跟拍瞄准时按住 Alt 操作界面，右键环视。Alt＋中键让准星回到鼠标位置。";
-            GUI.Label(new Rect(17, h - 55, w - 34, 44), hint, note);
-            if (Event.current.button == 0) GUI.DragWindow(new Rect(0, 0, w - 65, 29));
+            string hint = Loc.Get(!flight ? Loc.HintEditor : !AimBridge.Ready ? Loc.HintNoBridge : Loc.HintFlight);
+            GUI.Label(new Rect(17, h - 57, w - 34, 48), hint, note);
+            if (Event.current.button == 0) GUI.DragWindow(new Rect(0, 0, w - 73, 29));
         }
     }
 

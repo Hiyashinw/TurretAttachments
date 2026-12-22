@@ -62,6 +62,14 @@ try {
     Assert-Inspection (@($plugin.Types | Where-Object { $_.BaseType.FullName -eq 'PartModule' }).Count -eq 1) 'One host type'
     Assert-Inspection (@($plugin.Types | Where-Object { $_.CustomAttributes.AttributeType.Name -contains 'KSPAddon' }).Count -eq 5) 'Menu, editor and flight callbacks declared'
     Assert-Inspection ($ta.Methods.Where({$_.Name -eq 'Configure'}).CustomAttributes.AttributeType.Name -contains 'KSPEvent') 'Part menu entry'
+    Confirm-IL (Get-MethodIL $plugin TurretAttachments.Loc Get) @('KSP.Localization.Localizer::TryGetStringByTag','KSP.Localization.Localizer::get_CurrentLanguage') 'Localization lookup with language fallback'
+    Confirm-IL (Get-MethodIL $plugin TurretAttachments.Loc Format) @('KSP.Localization.Localizer::Format') 'Localization token formatting'
+    $enKeys = @([regex]::Matches((Get-Content -LiteralPath "$root\Localization\en-us.cfg" -Raw -Encoding UTF8), '^\s*(#LOC_TA_[A-Za-z0-9_]+)\s*=', [System.Text.RegularExpressions.RegexOptions]::Multiline) | ForEach-Object { $_.Groups[1].Value } | Sort-Object -Unique)
+    $zhKeys = @([regex]::Matches((Get-Content -LiteralPath "$root\Localization\zh-cn.cfg" -Raw -Encoding UTF8), '^\s*(#LOC_TA_[A-Za-z0-9_]+)\s*=', [System.Text.RegularExpressions.RegexOptions]::Multiline) | ForEach-Object { $_.Groups[1].Value } | Sort-Object -Unique)
+    Assert-Inspection ($enKeys.Count -ge 20 -and !(Compare-Object $enKeys $zhKeys)) 'Matching en-us and zh-cn localization keys'
+    foreach ($uiFile in @('Mount.cs','MountPanel.cs','TurretAttachmentHost.cs')) {
+        Assert-Inspection ((Get-Content -LiteralPath "$root\src\$uiFile" -Raw -Encoding UTF8) -notmatch '[\u4e00-\u9fff]') "No hardcoded Chinese UI strings - $uiFile"
+    }
     Assert-Inspection ((Get-MethodIL $ksp Part HasFreePivot).Contains('IJointLockState::IsJointUnlocked')) 'KSP detects pivot'
     Assert-Inspection ((Get-MethodIL $kjr KerbalJointReinforcement.KJRJointUtils IsJointAdjustmentValid).Contains('IJointLockState::IsJointUnlocked')) 'KJR recognizes same pivot'
     Confirm-IL (Get-MethodIL $ksp InternalModel OnUpdate) @('Part::orgPos','Part::orgRot','InternalSpace::WorldToInternal') 'IVA consumes neutral pose'

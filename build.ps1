@@ -31,6 +31,13 @@ $target = "$root\GameData\TurretAttachments\Plugins"
 New-Item -ItemType Directory -Path $target -Force | Out-Null
 Copy-Item -LiteralPath $binary -Destination $target -Force
 Copy-Item -LiteralPath "$root\LICENSE" -Destination "$root\GameData\TurretAttachments\LICENSE" -Force
+$locTarget = "$root\GameData\TurretAttachments\Localization"
+New-Item -ItemType Directory -Path $locTarget -Force | Out-Null
+$locFiles = @('en-us.cfg','zh-cn.cfg')
+foreach ($lf in $locFiles) {
+    Copy-Item -LiteralPath "$root\Localization\$lf" -Destination "$locTarget\$lf" -Force
+    if ((Get-FileHash -LiteralPath "$root\Localization\$lf").Hash -ne (Get-FileHash -LiteralPath "$locTarget\$lf").Hash) { throw "Localization staging mismatch - $lf" }
+}
 $built = (Get-FileHash -LiteralPath $binary).Hash
 if ($built -ne (Get-FileHash -LiteralPath "$target\TurretAttachments.dll").Hash) { throw 'Staging mismatch.' }
 if ((Get-FileHash -LiteralPath "$root\LICENSE").Hash -ne (Get-FileHash -LiteralPath "$root\GameData\TurretAttachments\LICENSE").Hash) { throw 'License staging mismatch.' }
@@ -66,12 +73,19 @@ function Write-CheckedArchive([string]$file, [string[]]$paths) {
     } finally { $zip.Dispose() }
     Write-Output "Verified $file ($($paths.Count) files)"
 }
-$source = @('LICENSE','README.md','build.ps1','src/TurretAttachments.csproj','tests/Verify-Static.ps1','tests/inventory.py')
+$source = @('LICENSE','README.md','README.zh-CN.md','build.ps1','Localization/en-us.cfg','Localization/zh-cn.cfg','src/TurretAttachments.csproj','tests/Verify-Static.ps1','tests/inventory.py')
 $source += @(Get-ChildItem -LiteralPath "$root\src" -Filter '*.cs' -File | Sort-Object Name | ForEach-Object { 'src/' + $_.Name })
 if ($StaticChecks -or ((Test-Path -LiteralPath "$root\artifacts\static.json") -and (Test-Path -LiteralPath "$root\artifacts\inventory.json"))) {
     $source += @('artifacts/static.json','artifacts/inventory.json')
 }
-Write-CheckedArchive "$dist\$base-KSP1.12.5.zip" @('GameData/TurretAttachments/Plugins/TurretAttachments.dll','GameData/TurretAttachments/LICENSE','README.md')
+Write-CheckedArchive "$dist\$base-KSP1.12.5.zip" @(
+    'GameData/TurretAttachments/Plugins/TurretAttachments.dll',
+    'GameData/TurretAttachments/Localization/en-us.cfg',
+    'GameData/TurretAttachments/Localization/zh-cn.cfg',
+    'GameData/TurretAttachments/LICENSE',
+    'README.md',
+    'README.zh-CN.md'
+)
 Write-CheckedArchive "$dist\$base-source.zip" $source
 Get-FileHash -LiteralPath "$dist\$base-KSP1.12.5.zip","$dist\$base-source.zip" | ForEach-Object {
     $_.Hash + '  ' + (Split-Path $_.Path -Leaf)
